@@ -74,8 +74,8 @@ export const ChapterView: React.FC<ChapterViewProps> = ({
             marginTop: 14,
             padding: '10px 14px',
             borderRadius: 9,
-            background: 'rgba(212, 175, 55, 0.08)',
-            border: '1px solid rgba(212, 175, 55, 0.25)',
+            background: 'color-mix(in srgb, var(--gold) 8%, transparent)',
+            border: '1px solid color-mix(in srgb, var(--gold) 25%, transparent)',
             fontSize: '0.85rem',
             color: 'var(--gold-light)'
           }}
@@ -92,7 +92,7 @@ export const ChapterView: React.FC<ChapterViewProps> = ({
               display: 'flex',
               alignItems: 'center',
               gap: 7,
-              color: '#6ee7b7',
+              color: 'var(--ok-ink)',
               fontWeight: 700,
               fontSize: '0.86rem',
               textTransform: 'uppercase',
@@ -150,8 +150,8 @@ export const ChapterView: React.FC<ChapterViewProps> = ({
                   style={{
                     padding: '12px 14px',
                     borderRadius: 10,
-                    background: 'rgba(8, 12, 22, 0.6)',
-                    border: '1px solid rgba(212, 175, 55, 0.16)'
+                    background: 'var(--panel-inset)',
+                    border: '1px solid color-mix(in srgb, var(--gold) 16%, transparent)'
                   }}
                 >
                   <div
@@ -232,12 +232,12 @@ export const ChapterView: React.FC<ChapterViewProps> = ({
           style={{
             marginTop: 18,
             borderColor: 'rgba(245, 158, 11, 0.45)',
-            background: 'linear-gradient(160deg, rgba(34, 24, 14, 0.85), rgba(14, 17, 29, 0.95))'
+            background: 'var(--warn-panel)'
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 10 }}>
-            <AlertTriangle size={18} color="#fbbf24" />
-            <h2 className="display-h2" style={{ color: '#fcd34d' }}>
+            <AlertTriangle size={18} color="var(--warn-ink)" />
+            <h2 className="display-h2" style={{ color: 'var(--warn-ink)' }}>
               100% Exam Traps to Watch Out For
             </h2>
           </div>
@@ -247,7 +247,7 @@ export const ChapterView: React.FC<ChapterViewProps> = ({
                 key={tIdx}
                 style={{
                   fontSize: '0.9rem',
-                  color: '#fef3c7',
+                  color: 'var(--warn-ink)',
                   padding: '9px 12px',
                   borderRadius: 8,
                   background: 'rgba(245, 158, 11, 0.08)',

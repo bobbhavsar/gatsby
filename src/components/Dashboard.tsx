@@ -73,7 +73,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectView }) 
           {progress.missedQuestionIds.length > 0 && (
             <button
               className="btn-outline"
-              style={{ borderColor: 'rgba(245, 158, 11, 0.5)', color: '#fcd34d' }}
+              style={{ borderColor: 'rgba(245, 158, 11, 0.5)', color: 'var(--warn-ink)' }}
               onClick={() => onSelectView({ kind: 'weak_spots' })}
             >
               <Flame size={17} /> Drill {progress.missedQuestionIds.length} Missed Questions
@@ -244,7 +244,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectView }) 
                   alignItems: 'center',
                   width: '100%',
                   paddingTop: 8,
-                  borderTop: '1px solid rgba(212, 175, 55, 0.14)',
+                  borderTop: '1px solid color-mix(in srgb, var(--gold) 14%, transparent)',
                   fontSize: '0.78rem'
                 }}
               >

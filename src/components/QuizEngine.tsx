@@ -373,7 +373,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
                   </div>
                 )}
 
-                <div style={{ fontSize: '0.86rem', color: '#a7f3d0', marginTop: 6 }}>
+                <div style={{ fontSize: '0.86rem', color: 'var(--ok-ink)', marginTop: 6 }}>
                   <strong>Answer: </strong>
                   {q.type === 'true_false'
                     ? q.correctAnswer
@@ -464,7 +464,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
             gap: 6,
             padding: 12,
             borderRadius: 10,
-            background: 'rgba(7, 11, 20, 0.7)',
+            background: 'var(--panel-inset)',
             border: '1px solid var(--border-gold)',
             marginBottom: 18
           }}
@@ -482,9 +482,9 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
                   borderRadius: 6,
                   border: isCurr
                     ? '2px solid var(--gold-light)'
-                    : '1px solid rgba(212, 175, 55, 0.25)',
-                  background: hasAns ? 'rgba(16, 185, 129, 0.22)' : 'rgba(255,255,255,0.04)',
-                  color: isCurr ? '#fff' : 'var(--ivory-muted)',
+                    : '1px solid color-mix(in srgb, var(--gold) 25%, transparent)',
+                  background: hasAns ? 'rgba(16, 185, 129, 0.22)' : 'var(--hover-veil)',
+                  color: isCurr ? 'var(--ink-strong)' : 'var(--ivory-muted)',
                   fontSize: '0.76rem',
                   fontWeight: 700,
                   cursor: 'pointer'
@@ -499,7 +499,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
 
       {/* Question Prompt — quote identification shows the quote only */}
       {currentQ.type !== 'quote_id' && (
-        <div style={{ fontSize: '1.05rem', fontWeight: 600, color: '#fff', marginBottom: 12 }}>
+        <div style={{ fontSize: '1.05rem', fontWeight: 600, color: 'var(--ink-strong)', marginBottom: 12 }}>
           {currentQ.prompt}
         </div>
       )}
@@ -515,7 +515,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
           style={{
             padding: '16px 18px',
             borderRadius: 10,
-            background: 'rgba(212, 175, 55, 0.07)',
+            background: 'color-mix(in srgb, var(--gold) 7%, transparent)',
             border: '1px solid var(--border-gold)',
             fontFamily: 'var(--font-serif)',
             fontSize: '1.22rem',
@@ -677,7 +677,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
               alignItems: 'center',
               gap: 8,
               fontWeight: 700,
-              color: isCorrectAnswer(currentQ, currentAns) ? '#6ee7b7' : '#fca5a5',
+              color: isCorrectAnswer(currentQ, currentAns) ? 'var(--ok-ink)' : 'var(--bad-ink)',
               marginBottom: 4
             }}
           >
@@ -692,7 +692,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
             )}
           </div>
           {currentQ.type === 'plot_sequence' && !isCorrectAnswer(currentQ, currentAns) && (
-            <div style={{ fontSize: '0.85rem', color: '#a7f3d0', marginBottom: 6 }}>
+            <div style={{ fontSize: '0.85rem', color: 'var(--ok-ink)', marginBottom: 6 }}>
               <strong>Correct Order:</strong>{' '}
               {currentQ.eventsInOrder.map((e, i) => `${i + 1}) ${e}`).join(' → ')}
             </div>
@@ -716,7 +716,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
           alignItems: 'center',
           marginTop: 22,
           paddingTop: 16,
-          borderTop: '1px solid rgba(212, 175, 55, 0.16)'
+          borderTop: '1px solid color-mix(in srgb, var(--gold) 16%, transparent)'
         }}
       >
         <button

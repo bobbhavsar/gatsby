@@ -12,6 +12,7 @@ import {
 import { allChapters } from '../data/chapters';
 import { TOTAL_EXAM_QUESTIONS } from '../data/examQuestions';
 import { UserProgress } from '../types';
+import { ThemeSwitcher } from './ThemeSwitcher';
 
 export type ActiveView =
   | { kind: 'dashboard' }
@@ -78,6 +79,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </div>
 
       <nav className="sidebar-nav">
+        <ThemeSwitcher />
+
         <div className="nav-section-label">Command Center</div>
         <button
           className={`nav-btn ${activeView.kind === 'dashboard' ? 'active' : ''}`}
@@ -142,7 +145,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             marginTop: 18,
             padding: '12px 14px',
             borderRadius: 10,
-            background: 'rgba(16, 185, 129, 0.08)',
+            background: 'color-mix(in srgb, var(--green-light) 10%, transparent)',
             border: '1px solid rgba(16, 185, 129, 0.25)',
             fontSize: '0.77rem',
             color: 'var(--ivory-muted)'
@@ -153,7 +156,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               display: 'flex',
               alignItems: 'center',
               gap: 6,
-              color: '#6ee7b7',
+              color: 'var(--ok-ink)',
               fontWeight: 700,
               marginBottom: 4
             }}
