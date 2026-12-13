@@ -9,7 +9,12 @@ import {
   Target
 } from 'lucide-react';
 import { allChapters } from '../data/chapters';
-import { EXAM_BLUEPRINT, QUESTION_TYPE_LABELS, getQuestionsForChapter } from '../data/examQuestions';
+import {
+  EXAM_BLUEPRINT,
+  QUESTION_TYPE_LABELS,
+  TOTAL_EXAM_QUESTIONS,
+  getQuestionsForChapter
+} from '../data/examQuestions';
 import { UserProgress } from '../types';
 import { ActiveView } from './Sidebar';
 
@@ -43,7 +48,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectView }) 
         <p className="lead-text" style={{ maxWidth: 740 }}>
           Built directly from your 11AP Study Guide and the complete text of F. Scott
           Fitzgerald’s novel. Study all 15 chapters, master every exact quote and symbol,
-          and conquer the full 110-question exam simulator.
+          and conquer the full {TOTAL_EXAM_QUESTIONS}-question exam simulator.
         </p>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 22 }}>
@@ -57,7 +62,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectView }) 
             className="btn-emerald"
             onClick={() => onSelectView({ kind: 'mock_exam' })}
           >
-            <ClipboardCheck size={17} /> Take 110-Question Mock Exam
+            <ClipboardCheck size={17} /> Take {TOTAL_EXAM_QUESTIONS}-Question Mock Exam
           </button>
           <button
             className="btn-outline"
@@ -100,13 +105,13 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectView }) 
             <div className="stat-value">
               {progress.lastMockExam
                 ? `${progress.lastMockExam.score}/${progress.lastMockExam.total}`
-                : '0/110'}
+                : `0/${TOTAL_EXAM_QUESTIONS}`}
             </div>
             <div className="stat-label">Last Full Mock Exam Score</div>
           </div>
 
           <div className="stat-box">
-            <div className="stat-value">110</div>
+            <div className="stat-value">{TOTAL_EXAM_QUESTIONS}</div>
             <div className="stat-label">Total Exam Points (Exact Blueprint)</div>
           </div>
         </div>
@@ -115,7 +120,9 @@ export const Dashboard: React.FC<DashboardProps> = ({ progress, onSelectView }) 
       {/* Exam Blueprint Section */}
       <div className="deco-divider">
         <Target size={18} />
-        <span className="display-h3">11AP Exam Blueprint — 110 Questions / 110 Points</span>
+        <span className="display-h3">
+          11AP Exam Blueprint — {TOTAL_EXAM_QUESTIONS} Questions / {TOTAL_EXAM_QUESTIONS} Points
+        </span>
       </div>
 
       <div className="deco-card">

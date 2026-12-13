@@ -8,10 +8,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'How is Nick Carraway related to Daisy Buchanan?',
     options: [
-      'He is her first cousin',
+      'He is her first cousin once removed through his mother',
       'He is her second cousin once removed',
-      'He is her brother-in-law',
-      'They are unrelated childhood neighbors from Chicago'
+      'He is her cousin only by marriage, through Tom',
+      'They are childhood neighbors from Chicago, unrelated'
     ],
     correctIndex: 1,
     explanation: 'Nick states in Ch. 1 (p. 8): "Daisy was my second cousin once removed and I’d known Tom in college."',
@@ -23,10 +23,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What sport is Jordan Baker famous for playing, and what scandal surrounded her?',
     options: [
-      'Tennis; she bribed a referee at Palm Beach',
-      'Polo; she rode an injured horse in Westchester',
-      'Golf; she was accused of moving her ball from a bad lie in a semi-final',
-      'Swimming; she lied about her qualifying time'
+      'Tennis; she bribed a referee to fix a club final in Palm Beach',
+      'Polo; she rode an injured pony in a Westchester match',
+      'Golf; she was accused of moving her ball in a semi-final',
+      'Swimming; she lied about her qualifying time at a county meet'
     ],
     correctIndex: 2,
     explanation: 'Jordan is a golf champion; Nick recalls a nearly publicized scandal where she allegedly moved her ball from a bad lie in the semi-final round (Ch. 3, p. 63).',
@@ -38,10 +38,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What does Gatsby’s "boarder" Ewing Klipspringer call Nick about in Chapter 9?',
     options: [
-      'To offer to pay for Gatsby’s funeral flowers',
-      'To ask if the butler can send him the pair of tennis shoes he left behind',
-      'To warn Nick that Meyer Wolfshiem is coming to West Egg',
-      'To ask for the sheet music to "The Love Nest"'
+      'To offer to pay for half of the cost of Gatsby’s funeral flowers and wreath',
+      'To ask if the butler can send him the tennis shoes he left behind',
+      'To warn Nick that Meyer Wolfshiem is coming out to West Egg',
+      'To ask Nick to mail him the sheet music for “The Love Nest”'
     ],
     correctIndex: 1,
     explanation: 'Klipspringer refuses to come to the funeral (citing a picnic in Greenwich) and admits he only called about a pair of tennis shoes he left at the mansion (Ch. 9, p. 180–181).',
@@ -69,9 +69,9 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     prompt: 'How do West Egg and East Egg differ despite being "identical in contour"?',
     options: [
       'West Egg is rural farmland, while East Egg is an industrial zone',
-      'West Egg represents flashy New Money, while East Egg represents established Old Money',
-      'West Egg is where Tom and Daisy live, while East Egg is where Gatsby lives',
-      'West Egg is inside Manhattan, while East Egg is in Connecticut'
+      'West Egg is flashy New Money; East Egg is established Old Money',
+      'West Egg is where Tom and Daisy live; East Egg is where Gatsby lives',
+      'West Egg sits inside Manhattan; East Egg lies in Connecticut'
     ],
     correctIndex: 1,
     explanation: 'West Egg is the "less fashionable" New Money peninsula (Gatsby, Nick), whereas East Egg’s "white palaces" belong to Old Money (Tom & Daisy) (Ch. 1, p. 7–8).',
@@ -83,10 +83,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What is Gatsby’s mansion modeled after, and who originally built it?',
     options: [
-      'A Roman villa; built by Dan Cody',
+      'A Roman villa on the Grand Canal; built by Dan Cody in 1912',
       'An Hôtel de Ville in Normandy; built by a brewer a decade earlier',
-      'A Georgian Colonial estate; built by Gatsby’s father',
-      'A Venetian palace; built by Meyer Wolfshiem'
+      'A Georgian Colonial estate; built by Gatsby’s father in 1900',
+      'A Venetian palace; built by Meyer Wolfshiem’s holding company in 1919'
     ],
     correctIndex: 1,
     explanation: 'In Ch. 1 (p. 7) it is a "factual imitation of some Hôtel de Ville in Normandy," and in Ch. 5 (p. 94–95) Nick notes a brewer built it early in the "period" craze.',
@@ -98,10 +98,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'How does Daisy react to Gatsby’s West Egg party in Chapter 6?',
     options: [
-      'She is thrilled by the spontaneity and begs Gatsby to host another',
-      'She is appalled by its "raw vigor" and dislikes everything except her half-hour alone with Gatsby',
-      'She immediately announces she is leaving Tom for Gatsby',
-      'She gets roaring drunk and dances on the canvas platform'
+      'She is thrilled by its raw vitality and begs him to host another party that same week',
+      'She is appalled by its "raw vigor" and likes only her half-hour alone with Gatsby',
+      'She immediately announces to the whole party that she is leaving Tom for Gatsby for good',
+      'She gets roaring drunk and dances barefoot on the canvas platform till dawn'
     ],
     correctIndex: 1,
     explanation: 'Nick observes that Daisy was "appalled by West Egg... She saw something awful in the very simplicity she failed to understand," enjoying only her half-hour alone with Gatsby on Nick’s steps (Ch. 6, p. 113–115).',
@@ -113,10 +113,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What happens to the symbolic power of the green light in Chapter 5 when Daisy finally visits Gatsby?',
     options: [
-      'It shines twice as brightly across the Sound',
-      'Its "colossal significance" vanishes because Daisy is now physically present',
-      'Tom turns the light off permanently',
-      'Gatsby realizes the light belongs to Jordan Baker’s dock'
+      'It suddenly shines twice as brightly across the dark Sound',
+      'Its "colossal significance" vanishes because Daisy is present',
+      'Tom reaches across the bay and turns that light off for good',
+      'Gatsby learns the light actually belongs to Jordan’s dock'
     ],
     correctIndex: 1,
     explanation: 'Nick reflects that compared to the great distance that had separated them, the light had seemed as close as a star to the moon; now "it was again a green light on a dock. His count of enchanted objects had diminished by one" (Ch. 5, p. 100).',
@@ -128,10 +128,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What happens to Nick’s defunct mantelpiece clock during Gatsby and Daisy’s reunion in Chapter 5?',
     options: [
-      'Gatsby smashes it on the floor in anger',
-      'It tilts dangerously under Gatsby’s head, and he catches it with trembling fingers',
-      'Daisy winds it up so it starts chiming',
-      'Nick throws it out the window into the rain'
+      'Gatsby smashes it on the marble hearth in a burst of nervous anger',
+      'It tilts under Gatsby’s head; he catches it, fingers trembling',
+      'Daisy winds it up so it starts chiming the wrong hour',
+      'Nick tosses it out of the window into the rain-soaked garden'
     ],
     correctIndex: 1,
     explanation: 'Leaning back in strained boredom, Gatsby’s head tilts the defunct clock; he catches it with trembling fingers and apologizes, symbolizing his desire to arrest time (Ch. 5, p. 92–93).',
@@ -153,10 +153,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'Why does Nick Carraway originally move to New York in the spring of 1922?',
     options: [
-      'To escape a criminal investigation in Chicago',
-      'To learn the bond business after returning restless from WWI',
-      'To marry Jordan Baker',
-      'To manage Gatsby’s estate'
+      'To escape a criminal investigation waiting for him in Chicago',
+      'To learn the bond business after returning restless from the war',
+      'To marry Jordan Baker, whom he had met in Louisville',
+      'To manage Gatsby’s estate while the owner was abroad'
     ],
     correctIndex: 1,
     explanation: 'After WWI, the Midwest felt "like the ragged edge of the universe," so Nick decided to go East and learn the bond business, financed by his father for a year (Ch. 1, p. 5).',
@@ -167,12 +167,7 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     chapterId: 'ch-5-setting',
     type: 'multiple_choice',
     prompt: 'What real-world 1919 event is Meyer Wolfshiem credited with fixing?',
-    options: [
-      'The Presidential Election',
-      'The World’s Series',
-      'The Kentucky Derby',
-      'The New York Stock Exchange crash'
-    ],
+    options: ['The Presidential Election', 'The World’s Series', 'The Kentucky Derby', 'The Stock Exchange crash'],
     correctIndex: 1,
     explanation: 'Gatsby tells Nick in Ch. 4 (p. 79) that Meyer Wolfshiem is "the man who fixed the World’s Series back in 1919."',
     textRef: 'Ch. 4, p. 79'
@@ -183,10 +178,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'Which statement BEST describes Nick Carraway as a narrator?',
     options: [
-      'Third-person omniscient and completely objective',
-      'First-person peripheral narrator who claims objectivity but is deeply subjective and biased toward Gatsby',
-      'Uninvolved bystander who never participates in the plot',
-      'Second-person narrator addressing Daisy directly'
+      'Third-person omniscient and completely objective, with no personal stake',
+      'First-person peripheral narrator who claims objectivity but favors Gatsby',
+      'An uninvolved bystander who observes but never enters the plot',
+      'Second-person narrator who addresses Daisy directly throughout'
     ],
     correctIndex: 1,
     explanation: 'Nick is a first-person observer who claims to reserve judgment, yet he actively facilitates Gatsby and Daisy’s affair and openly exempts Gatsby from his moral scorn (Ch. 1, p. 4).',
@@ -198,10 +193,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What undermines Nick’s claim in Chapter 3 that he is "one of the few honest people that I have ever known"?',
     options: [
-      'He steals money from the Probity Trust',
-      'He is still writing "Love, Nick" to a girl out West while pursuing Jordan, and he conceals facts from Tom and Daisy',
-      'He admits he lied about fighting in World War I',
-      'He accepts a bribe from Meyer Wolfshiem'
+      'He quietly steals money from the Probity Trust where he works',
+      'He writes “Love, Nick” to a girl back West while courting Jordan',
+      'He admits he lied about fighting in the Third Division in the war',
+      'He accepts a bribe from Meyer Wolfshiem to look the other way'
     ],
     correctIndex: 1,
     explanation: 'Right before his boast, Nick admits he had a "vague understanding" with a girl back home (signing letters "Love, Nick"), and in Ch. 9 Jordan calls him out for throwing her over.',
@@ -213,10 +208,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'How does Nick’s attitude toward Jordan Baker change by Chapter 9?',
     options: [
-      'He proposes marriage to her at Gatsby’s funeral',
-      'He becomes disgusted with the East’s carelessness, breaks off with her, and she tells him she is engaged to another man',
-      'He discovers she was driving the car that killed Myrtle',
-      'He moves to Louisville to live near her aunt'
+      'He proposes marriage to her in the rain at Gatsby’s funeral',
+      'He breaks off with her, and she says she is marrying another man',
+      'He learns that she, not Daisy, was driving the car that hit Myrtle',
+      'He moves to Louisville to live near her aunt and play golf'
     ],
     correctIndex: 1,
     explanation: 'Nick has "had enough of all of them" in Ch. 7, and in Ch. 9 he visits Jordan to leave things in order; she says he threw her over on the phone and claims she is engaged to another man (p. 189–190).',
@@ -243,10 +238,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'Why did 17-year-old James Gatz drop out of St. Olaf College after two weeks?',
     options: [
-      'He was drafted into World War I',
-      'He was dismayed by its indifference to his destiny and despised the janitor’s work he had to do to pay his way',
-      'He won a $25,000 scholarship to Oxford',
-      'He met Daisy Fay in Minnesota'
+      'He was drafted into the army before his second semester had begun',
+      'He resented its indifference to his destiny and the janitor’s work',
+      'He won a $25,000 scholarship and left to study at Oxford first',
+      'He met Daisy Fay at a dance in Minnesota and followed her East'
     ],
     correctIndex: 1,
     explanation: 'Gatz stayed at St. Olaf only two weeks, "despising the janitor’s work with which he was to pay his way through" (Ch. 6, p. 106).',
@@ -258,10 +253,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What is the truth behind Gatsby’s claim that he was "educated at Oxford"?',
     options: [
-      'He never set foot in England; the photograph was forged',
-      'He attended Oxford for four years on a family tradition',
-      'He spent five months at Oxford in 1919 through a post-Armistice military program for officers',
-      'He only visited Oxford for a single weekend with Dan Cody'
+      'He never set foot in England; the Trinity photograph was faked',
+      'He attended Oxford for four full years on a family tradition',
+      'He spent five months there in 1919 under a military program',
+      'He visited Oxford for one weekend only, touring with Dan Cody'
     ],
     correctIndex: 2,
     explanation: 'Under Tom’s questioning at the Plaza Hotel, Gatsby explains it was an Armistice opportunity for officers and he stayed only five months in 1919 (Ch. 7, p. 137–138).',
@@ -273,10 +268,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'How did Dan Cody influence the young Jay Gatsby?',
     options: [
-      'Cody taught him how to bootleg alcohol in Chicago',
-      'Cody gave him yachting clothes, took him around the continent for 5 years, and indirectly taught him not to drink',
-      'Cody paid for Gatsby’s wedding to Daisy',
-      'Cody introduced Gatsby to Meyer Wolfshiem'
+      'Cody taught him how to run bootleg liquor through Chicago speakeasies',
+      'Cody gave him yachting clothes, kept him five years, cured him of drink',
+      'Cody paid for Gatsby’s wedding to Daisy in Louisville in 1919',
+      'Cody introduced Gatsby to Meyer Wolfshiem at Winebrenner’s poolroom in 1919'
     ],
     correctIndex: 1,
     explanation: 'Cody bought Gatsby a blue coat and duck trousers, employed him for 5 years on the Tuolomee, and Cody’s drunken excesses caused Gatsby to "let liquor alone" (Ch. 6, p. 107–108).',
@@ -288,10 +283,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'In Chapter 5, how long does Gatsby admit it actually took him to earn the money for his mansion?',
     options: [
-      'Ten years',
+      'About ten years of work',
       'Just three years',
-      'He inherited all of it from his parents',
-      'Six months'
+      'Inherited it all from his parents',
+      'No more than six months'
     ],
     correctIndex: 1,
     explanation: 'Gatsby slips up in Ch. 5 (p. 96): "It took me just three years to earn the money that bought it," before hastily claiming he lost his inheritance in the war panic.',
@@ -303,10 +298,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What does Tom Buchanan reveal Gatsby’s "drug stores" actually were?',
     options: [
-      'Legitimate pharmacies in Louisville',
-      'Fronts in New York and Chicago that sold illegal grain alcohol over the counter',
-      'Warehouses storing stolen European art',
-      'Cover businesses for Dan Cody’s copper mines'
+      'Legitimate pharmacies that Tom’s own family owned in Louisville',
+      'Fronts in New York and Chicago selling grain alcohol illegally',
+      'Warehouses where stolen European paintings were stored',
+      'Cover businesses for Dan Cody’s failing copper mines'
     ],
     correctIndex: 1,
     explanation: 'At the Plaza Hotel, Tom exposes that Gatsby and Wolfshiem bought side-street drugstores to sell grain alcohol over the counter (Ch. 7, p. 143).',
@@ -318,10 +313,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What does Slagle’s phone call from Chicago in Chapter 9 reveal about Gatsby’s other illegal business?',
     options: [
-      'Gatsby was running an illegal gambling casino in Detroit',
-      'Gatsby was trafficking stolen or fraudulent bonds ("Young Parke’s in trouble")',
-      'Gatsby was smuggling diamonds from Montenegro',
-      'Gatsby was bribing the Governor of New York'
+      'Gatsby was quietly running an illegal gambling house in Detroit',
+      'Gatsby was trafficking stolen or fraudulent bonds',
+      'Gatsby was smuggling uncut diamonds out of Montenegro',
+      'Gatsby was bribing the Governor of New York for protection'
     ],
     correctIndex: 1,
     explanation: 'Slagle calls to report that Young Parke was arrested handing bonds over the counter in Chicago five minutes after a circular arrived from NY with the bond numbers (Ch. 9, p. 177).',
@@ -333,10 +328,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'Why does Owl Eyes compare Gatsby to "a regular Belasco" in Chapter 3?',
     options: [
-      'Because Gatsby is a famous Italian opera singer',
-      'Because Gatsby’s library is staged with hyper-realistic props (real books), yet the pages are uncut—like a Broadway set',
-      'Because Gatsby’s mansion has secret underground tunnels',
-      'Because Gatsby speaks fluent French and German'
+      'Because Gatsby once sang professionally with an Italian opera company',
+      'Because his real books are props with uncut pages, like a stage set',
+      'Because his mansion hides a maze of secret underground tunnels',
+      'Because he speaks fluent French, German and Italian'
     ],
     correctIndex: 1,
     explanation: 'David Belasco was a Broadway producer famous for ultra-realistic stage sets. Owl Eyes marvels that the books are real printed matter, yet Gatsby "knew when to stop too—didn’t cut the pages" (Ch. 3, p. 50).',
@@ -348,10 +343,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What happens to Owl Eyes right after Nick leaves Gatsby’s party in Chapter 3?',
     options: [
-      'He is arrested for stealing books from the library',
-      'He is standing beside a wrecked coupé that lost a wheel in a ditch, insisting he wasn’t the one driving',
-      'He falls asleep in Gatsby’s marble swimming pool',
-      'He leaves with Jordan Baker for Westchester'
+      'He is arrested for trying to steal a rare book from the library',
+      'He stands by a coupé that lost a wheel, denying he was driving',
+      'He falls asleep on a raft in Gatsby’s marble swimming pool',
+      'He leaves with Jordan Baker for a party in Westchester'
     ],
     correctIndex: 1,
     explanation: 'Fifty feet from Gatsby’s door, a coupé loses a wheel on a wall; Owl Eyes insists "I wasn’t even trying [to drive]" because another drunk man was behind the wheel (Ch. 3, p. 59–60).',
@@ -363,10 +358,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'How does Tom Buchanan react when Myrtle refuses to stop shouting Daisy’s name in Chapter 2?',
     options: [
-      'He walks out of the apartment and never returns',
-      'He breaks Myrtle’s nose with a short deft movement of his open hand',
-      'He forces George Wilson to come up to the apartment',
-      'He laughs and pours her another glass of whiskey'
+      'He walks out of the apartment and does not come back that night',
+      'He breaks Myrtle’s nose with one short, deft movement of his hand',
+      'He has Wolfshiem’s men drag George Wilson up to the apartment',
+      'He laughs and pours her another glass of rye whiskey'
     ],
     correctIndex: 1,
     explanation: 'When Myrtle shouts "Daisy! Daisy! Daisy!", Tom breaks her nose with his open hand, leaving bloody towels on the bathroom floor (Ch. 2, p. 41).',
@@ -378,10 +373,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'Why did Myrtle Wilson run out into the road in front of Gatsby’s yellow car in Chapter 7?',
     options: [
-      'She wanted to ask Gatsby for a job at his mansion',
-      'She thought Tom was driving the yellow car (having seen him in it earlier) and ran out to speak to him / escape George',
-      'She was chasing her Airedale puppy',
-      'She saw Daisy waving from the passenger seat'
+      'She wanted to ask Gatsby for a job and beg him to help George',
+      'She thought Tom was driving and ran out to speak to him',
+      'She was chasing the Airedale puppy Tom had bought her',
+      'She had seen Daisy waving from the passenger seat'
     ],
     correctIndex: 1,
     explanation: 'Myrtle had seen Tom driving the yellow car earlier when he stopped for gas; locked upstairs by George, she broke out and ran toward the yellow car thinking Tom was inside (Ch. 7, p. 131–133, 146, 154).',
@@ -393,10 +388,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What does Gatsby demand Daisy tell Tom at the Plaza Hotel in Chapter 7?',
     options: [
-      'That she is moving to Chicago with Jordan',
-      'That she never loved Tom, so they can erase the past and marry in Louisville',
-      'That Pammy is actually Gatsby’s daughter',
-      'That Tom should pay Gatsby for the yellow car'
+      'That she is moving to Chicago with Jordan that same week',
+      'That she never loved Tom, so the past can be wiped out',
+      'That Pammy is really Gatsby’s daughter, not Tom’s',
+      'That Tom owes Gatsby money for the wrecked yellow car'
     ],
     correctIndex: 1,
     explanation: 'Gatsby insists Daisy say "I never loved him" so the past three/five years can be "wiped out forever" and they can marry from her house in Louisville (Ch. 6, p. 118; Ch. 7, p. 141).',
@@ -408,10 +403,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'Why does Gatsby wait outside the Buchanans’ house until 4:00 a.m. after Myrtle’s death?',
     options: [
-      'He is waiting to steal Tom’s blue coupé',
-      'He wants to make sure Tom doesn’t hurt Daisy—if Tom tries any brutality, Daisy is supposed to blink her bedroom light',
-      'He is waiting for Nick to bring his taxi back',
-      'He is hiding from the police in the bushes'
+      'He is waiting for a chance to steal Tom’s blue coupé from the drive',
+      'He is guarding Daisy, who would blink her bedroom light for help',
+      'He is waiting for Nick to bring the yellow car back',
+      'He is hiding from the police in the shrubbery'
     ],
     correctIndex: 1,
     explanation: 'Gatsby tells Nick he is guarding Daisy in case Tom bothers her about the afternoon; meanwhile, Nick peeks in and sees Tom and Daisy conspiring calmly in the kitchen (Ch. 7, p. 154–156).',
@@ -423,10 +418,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What does Nick see when he peers through the Buchanans’ pantry window at the end of Chapter 7?',
     options: [
-      'Tom packing a suitcase alone while Daisy cries upstairs',
-      'Tom and Daisy sitting opposite each other at the kitchen table over cold fried chicken, Tom’s hand covering hers as if conspiring',
-      'Daisy calling the police to confess she hit Myrtle',
-      'Jordan Baker arguing with Tom about Gatsby'
+      'Tom packing a suitcase alone in the hall while Daisy sobs upstairs',
+      'Tom and Daisy over cold fried chicken, hands clasped, conspiring',
+      'Daisy on the telephone, confessing to the police that she hit Myrtle',
+      'Jordan Baker in the kitchen, arguing with Tom about Gatsby'
     ],
     correctIndex: 1,
     explanation: 'Nick sees an "unmistakable air of natural intimacy" as Tom talks intently across the table, his hand covering Daisy’s, looking as though "they were conspiring together" (Ch. 7, p. 155).',
@@ -438,10 +433,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What did Tom Buchanan do during the "three missing hours" after Myrtle’s death when George Wilson came to East Egg?',
     options: [
-      'He told Wilson that Daisy was driving the yellow car',
-      'He told Wilson that Gatsby owned the yellow car, knowing Wilson had a revolver in his pocket',
-      'He gave Wilson $10,000 to leave town',
-      'He called the police to arrest Wilson'
+      'He told Wilson that Daisy, not Gatsby, had been driving the car',
+      'He told Wilson that Gatsby owned the yellow car',
+      'He gave Wilson $10,000 in cash and told him to leave town',
+      'He telephoned the police and had Wilson arrested that night'
     ],
     correctIndex: 1,
     explanation: 'In Ch. 9 (p. 190–191), Tom admits to Nick: "I told him the truth... He was crazy enough to kill me if I hadn’t told him who owned the car."',
@@ -452,12 +447,7 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     chapterId: 'ch-13-ending-irony',
     type: 'multiple_choice',
     prompt: 'Which of Gatsby’s former party guests actually attends his funeral in Chapter 9?',
-    options: [
-      'Ewing Klipspringer',
-      'Meyer Wolfshiem',
-      'Owl Eyes',
-      'Daisy Buchanan'
-    ],
+    options: ['Ewing Klipspringer', 'Meyer Wolfshiem', 'Owl Eyes', 'Daisy Buchanan'],
     correctIndex: 2,
     explanation: 'Only Owl Eyes arrives at the cemetery in the rain, marveling "Why, my God! they used to go there by the hundreds" (Ch. 9, p. 186–187).',
     textRef: 'Ch. 9, p. 186–187'
@@ -468,10 +458,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What does Nick do on his final night in West Egg when he visits Gatsby’s empty mansion?',
     options: [
-      'He takes a swim in Gatsby’s pool',
-      'He erases an obscene word scrawled with a piece of brick on Gatsby’s white steps',
-      'He burns Gatsby’s Hopalong Cassidy book',
-      'He leaves a wreath of flowers on the front door'
+      'He takes one last swim in Gatsby’s unused marble pool',
+      'He erases an obscene word scrawled on the white steps',
+      'He burns Gatsby’s Hopalong Cassidy book in the fireplace',
+      'He leaves a wreath of white roses on the front door'
     ],
     correctIndex: 1,
     explanation: 'Nick erases an obscene word scrawled by a boy on the white steps with his shoe, then walks down to the beach to meditate on the Dutch sailors and the green light (Ch. 9, p. 192).',
@@ -483,10 +473,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What does Nick compare Long Island to in the closing paragraphs of the novel?',
     options: [
-      'A "fresh, green breast of the new world" that once flowered for Dutch sailors’ eyes',
-      'A "vast, howling wilderness" destroyed by railroads',
-      'A "golden palace" built for kings',
-      'An "unquiet grave" for lost soldiers'
+      'The “fresh, green breast of the new world” Dutch sailors saw',
+      'A “vast, howling wilderness” destroyed by the new railroads',
+      'A “golden palace” that was built for European kings',
+      'An “unquiet grave” for the soldiers lost in the war'
     ],
     correctIndex: 0,
     explanation: 'As the houses melt away in the moonlight, Nick imagines the island as the "fresh, green breast of the new world" that pandered to humanity’s "capacity for wonder" (Ch. 9, p. 192–193).',
@@ -498,10 +488,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'Which theme is BEST illustrated by the contrast between Gatsby’s 1906 Hopalong Cassidy schedule and his 1922 wealth?',
     options: [
-      'The triumph of rural farming over urban industry',
-      'The corruption of the American Dream from disciplined self-improvement into materialism and illegal shortcuts',
-      'The importance of formal university education at St. Olaf',
-      'The superiority of European aristocracy over American democracy'
+      'The triumph of rural farming values over urban industrial life',
+      'The corruption of the American Dream into materialism and shortcuts',
+      'The lasting importance of the formal education he began at St. Olaf College',
+      'The superiority of European aristocracy to American democracy'
     ],
     correctIndex: 1,
     explanation: 'Gatsby’s boyish Benjamin-Franklin-style schedule ("Study electricity," "Save $3.00 per week") contrasts tragically with the bootlegging and stolen bonds that funded his mansion.',
@@ -513,10 +503,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What outfit does Gatsby wear to Nick’s house for his nervous Chapter 5 tea reunion with Daisy?',
     options: [
-      'A pink suit and red tie',
-      'A white flannel suit, silver shirt, and gold-colored tie',
-      'A dark blue yachting uniform',
-      'A caramel-colored suit'
+      'A pink suit with a red tie and a white carnation boutonnière',
+      'A white flannel suit, silver shirt and gold-colored tie',
+      'A dark blue yachting uniform with brass buttons',
+      'A caramel-colored suit with a pale straw boater'
     ],
     correctIndex: 1,
     explanation: 'Gatsby arrives pale and sleepless in a "white flannel suit, silver shirt and gold-colored tie" (Ch. 5, p. 90)—wearing colors of purity and wealth.',
@@ -528,10 +518,10 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
     type: 'multiple_choice',
     prompt: 'What colors are used to describe Gatsby’s parties and estate in Chapter 3?',
     options: [
-      'Ash-grey walls and black curtains',
-      '"Blue gardens," "yellow cocktail music," and a chauffeur in "robin’s egg blue"',
-      'Crimson carpets and white Georgian columns',
-      'Green neon signs and brown muslin'
+      'Ash-grey walls, black curtains and a wheezing piano in the hall',
+      '“Blue gardens,” “yellow cocktail music,” a robin’s egg chauffeur',
+      'Crimson carpets, white Georgian columns and rows of gilded brass lamps',
+      'Green neon signs, brown muslin drapes and a small jazz band'
     ],
     correctIndex: 1,
     explanation: 'In Ch. 3, guests come and go like moths in Gatsby’s "blue gardens" (p. 43), the orchestra plays "yellow cocktail music" (p. 44), and his chauffeur wears "robin’s egg blue" (p. 45).',

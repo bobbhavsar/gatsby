@@ -1,13 +1,19 @@
 import React, { useEffect, useState } from 'react';
 import { Menu } from 'lucide-react';
 import { allChapters } from './data/chapters';
-import { QUESTION_TYPE_LABELS, allExamQuestions } from './data/examQuestions';
+import {
+  EXAM_BLUEPRINT,
+  QUESTION_TYPE_LABELS,
+  TOTAL_EXAM_QUESTIONS,
+  allExamQuestions
+} from './data/examQuestions';
 import { QuestionType, UserProgress } from './types';
 import { ActiveView, Sidebar } from './components/Sidebar';
 import { Dashboard } from './components/Dashboard';
 import { ChapterView } from './components/ChapterView';
 import { QuizEngine } from './components/QuizEngine';
 import { FlashcardsView } from './components/FlashcardsView';
+import { PlotTimelineView } from './components/PlotTimelineView';
 
 const STORAGE_KEY = 'gatsby-11ap-progress-v1';
 
@@ -125,9 +131,11 @@ export const App: React.FC = () => {
     if (activeView.kind === 'mock_exam') {
       return (
         <QuizEngine
-          key="mock-exam-110"
-          title="110-Question Full 11AP Mock Exam"
-          subtitle="22 Quote ID • 6 Plot Sequencing • 36 Multiple Choice • 39 True/False • 7 Symbolism Matching"
+          key="mock-exam-full"
+          title={`${TOTAL_EXAM_QUESTIONS}-Question Full 11AP Mock Exam`}
+          subtitle={EXAM_BLUEPRINT.map((bp) => `${bp.count} ${QUESTION_TYPE_LABELS[bp.type]}`).join(
+            ' • '
+          )}
           questions={allExamQuestions}
           mode="exam"
           onFinish={(res) => {
@@ -182,6 +190,14 @@ export const App: React.FC = () => {
 
     if (activeView.kind === 'flashcards') {
       return <FlashcardsView />;
+    }
+
+    if (activeView.kind === 'timeline') {
+      return (
+        <PlotTimelineView
+          onStartDrill={() => handleSelectView({ kind: 'type_drill', filterType: 'plot_sequence' })}
+        />
+      );
     }
 
     return null;

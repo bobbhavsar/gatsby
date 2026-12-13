@@ -581,6 +581,73 @@ body {
   color: #fee2e2;
 }
 
+/* Plot Timeline */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 14px;
+  padding-left: 2px;
+}
+
+.timeline-marker {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--bg-deep);
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+}
+
+.timeline-body {
+  flex: 1;
+  padding: 10px 14px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  background: rgba(8, 12, 22, 0.55);
+  border-left: 2px solid rgba(212, 175, 55, 0.45);
+}
+
+.timeline-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.timeline-chapter {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--green-light);
+}
+
+.timeline-event {
+  font-size: 0.92rem;
+  color: var(--ivory);
+}
+
+.timeline-note {
+  margin-top: 5px;
+  font-size: 0.82rem;
+  color: var(--ivory-muted);
+  font-style: italic;
+}
+
 /* Plot Sequence Item */
 .seq-item {
   display: flex;

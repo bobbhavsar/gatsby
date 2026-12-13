@@ -129,7 +129,12 @@ export const quoteIdQuestions: MultipleChoiceQuestion[] = [
     type: 'quote_id',
     prompt: 'Who cries these words half an hour before her bridal dinner?',
     quote: '“Take ‘em downstairs and give ‘em back to whoever they belong to. Tell ‘em all Daisy’s change’ her mine!”',
-    options: ['Jordan Baker', 'Daisy Fay (Buchanan)', 'Myrtle Wilson', 'Catherine'],
+    options: [
+      'Jordan Baker, at the wedding',
+      'Daisy Fay, the bride',
+      'Myrtle Wilson, the mistress',
+      'Catherine, Myrtle’s sister'
+    ],
     correctIndex: 1,
     explanation: 'Jordan recalls finding Daisy drunk with a bottle of sauterne, Gatsby’s letter, and Tom’s $350,000 pearls in a waste-basket (Ch. 4, p. 82).',
     textRef: 'Ch. 4, p. 82'
@@ -151,7 +156,12 @@ export const quoteIdQuestions: MultipleChoiceQuestion[] = [
     type: 'quote_id',
     prompt: 'Who is described as springing from his "Platonic conception of himself"?',
     quote: '“The truth was that Jay Gatsby, of West Egg, Long Island, sprang from his Platonic conception of himself. He was a son of God...”',
-    options: ['Nick Carraway', 'Jay Gatsby (James Gatz)', 'Dan Cody', 'Tom Buchanan'],
+    options: [
+      'Nick Carraway, the narrator',
+      'Jay Gatsby, born James Gatz',
+      'Tom Buchanan of East Egg',
+      'Dan Cody, the yachtsman'
+    ],
     correctIndex: 1,
     explanation: 'Nick reveals James Gatz’s self-invention at age 17 on Lake Superior in Ch. 6 (p. 105).',
     textRef: 'Ch. 6, p. 105'

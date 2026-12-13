@@ -43,6 +43,41 @@ function shuffleDifferent(arr: string[]): string[] {
   return copy;
 }
 
+function hashString(input: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < input.length; i++) {
+    h = Math.imul(h ^ input.charCodeAt(i), 16777619);
+  }
+  return h >>> 0;
+}
+
+function mulberry32(seed: number): () => number {
+  let a = seed;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/**
+ * Stable answer order per question, so the correct choice is not biased toward
+ * any one slot. Same question id always gives the same order.
+ */
+function optionOrder(id: string, count: number): number[] {
+  const rand = mulberry32(hashString(id));
+  const order = Array.from({ length: count }, (_, i) => i);
+  for (let i = count - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  if (count > 1 && order.every((v, i) => v === i)) {
+    [order[0], order[1]] = [order[1], order[0]];
+  }
+  return order;
+}
+
 function isCorrectAnswer(q: ExamQuestion, ans: AnswerValue | undefined): boolean {
   if (ans === undefined) return false;
   if (q.type === 'true_false') {
@@ -69,6 +104,18 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
   const [submitted, setSubmitted] = useState(false);
   const [secondsElapsed, setSecondsElapsed] = useState(0);
   const [showNavGrid, setShowNavGrid] = useState(false);
+
+  // Shuffled answer order, fixed for this session so positions cannot be memorised
+  const [sessionSeed] = useState(() => Math.floor(Math.random() * 1000000));
+  const optionOrders = useMemo(() => {
+    const map: Record<string, number[]> = {};
+    questions.forEach((q) => {
+      if ('options' in q && q.options) {
+        map[q.id] = optionOrder(`${q.id}-${sessionSeed}`, q.options.length);
+      }
+    });
+    return map;
+  }, [questions, sessionSeed]);
 
   // Initialize shuffled sequences for plot_sequence questions
   const initialSequences = useMemo(() => {
@@ -310,7 +357,9 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
                   )}
                 </div>
 
-                <div style={{ fontWeight: 600, marginBottom: 6 }}>{q.prompt}</div>
+                {q.type !== 'quote_id' && (
+                  <div style={{ fontWeight: 600, marginBottom: 6 }}>{q.prompt}</div>
+                )}
                 {'quote' in q && q.quote && (
                   <div className="quote-block" style={{ margin: '8px 0' }}>
                     <div className="quote-text" style={{ fontSize: '1.02rem' }}>
@@ -448,10 +497,12 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
         </div>
       )}
 
-      {/* Question Prompt */}
-      <div style={{ fontSize: '1.05rem', fontWeight: 600, color: '#fff', marginBottom: 12 }}>
-        {currentQ.prompt}
-      </div>
+      {/* Question Prompt — quote identification shows the quote only */}
+      {currentQ.type !== 'quote_id' && (
+        <div style={{ fontSize: '1.05rem', fontWeight: 600, color: '#fff', marginBottom: 12 }}>
+          {currentQ.prompt}
+        </div>
+      )}
 
       {'quote' in currentQ && currentQ.quote && (
         <div className="quote-block" style={{ marginBottom: 16 }}>
@@ -480,37 +531,40 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
         currentQ.type === 'quote_id' ||
         currentQ.type === 'symbolism_match') && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          {currentQ.options.map((opt, idx) => {
-            const isSel = currentAns === idx;
-            let cls = 'option-btn';
-            if (isRevealed) {
-              if (idx === currentQ.correctIndex) cls += ' correct';
-              else if (isSel) cls += ' wrong';
-            } else if (isSel) {
-              cls += ' selected';
-            }
+          {(optionOrders[currentQ.id] || currentQ.options.map((_, i) => i)).map(
+            (optionIndex, displayIdx) => {
+              const opt = currentQ.options[optionIndex];
+              const isSel = currentAns === optionIndex;
+              let cls = 'option-btn';
+              if (isRevealed) {
+                if (optionIndex === currentQ.correctIndex) cls += ' correct';
+                else if (isSel) cls += ' wrong';
+              } else if (isSel) {
+                cls += ' selected';
+              }
 
-            return (
-              <button
-                key={idx}
-                className={cls}
-                disabled={isRevealed}
-                onClick={() => setAnswer(currentQ.id, idx)}
-              >
-                <span
-                  style={{
-                    fontFamily: 'var(--font-display)',
-                    fontWeight: 700,
-                    color: 'var(--gold)',
-                    minWidth: 22
-                  }}
+              return (
+                <button
+                  key={optionIndex}
+                  className={cls}
+                  disabled={isRevealed}
+                  onClick={() => setAnswer(currentQ.id, optionIndex)}
                 >
-                  {String.fromCharCode(65 + idx)}.
-                </span>
-                <span>{opt}</span>
-              </button>
-            );
-          })}
+                  <span
+                    style={{
+                      fontFamily: 'var(--font-display)',
+                      fontWeight: 700,
+                      color: 'var(--gold)',
+                      minWidth: 22
+                    }}
+                  >
+                    {String.fromCharCode(65 + displayIdx)}.
+                  </span>
+                  <span>{opt}</span>
+                </button>
+              );
+            }
+          )}
         </div>
       )}
 

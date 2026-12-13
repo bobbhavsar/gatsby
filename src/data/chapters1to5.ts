@@ -130,7 +130,7 @@ export const chapters1to5: StudyChapter[] = [
     title: 'Plot Sequencing & Timeline',
     studyGuideBullet: 'General understanding of the order of the major events in the plot',
     subtitle:
-      'Chapter-by-chapter chronological mastery so you ace all 6 Plot Sequencing questions on the exam.',
+      'Chapter-by-chapter chronological mastery, plus a full-novel timeline, so you ace all 12 Plot Sequencing questions on the exam.',
     keyTakeaways: [
       'The novel spans the summer of 1922 (June to September), framed by Nick’s return to the Midwest two years later (1924).',
       'Flashbacks are NOT in chronological order of the narrative: we learn about Gatsby & Daisy in 1917 (Ch. 4 & 8) and James Gatz’s youth with Dan Cody (Ch. 6 & 8) AFTER meeting Gatsby in Ch. 3.',

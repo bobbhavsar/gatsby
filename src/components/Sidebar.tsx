@@ -6,10 +6,12 @@ import {
   Flame,
   Layers,
   LayoutDashboard,
+  ListOrdered,
   Sparkles,
   X
 } from 'lucide-react';
 import { allChapters } from '../data/chapters';
+import { TOTAL_EXAM_QUESTIONS } from '../data/examQuestions';
 import { UserProgress } from '../types';
 
 export type ActiveView =
@@ -18,7 +20,8 @@ export type ActiveView =
   | { kind: 'mock_exam' }
   | { kind: 'type_drill'; filterType: string }
   | { kind: 'weak_spots' }
-  | { kind: 'flashcards' };
+  | { kind: 'flashcards' }
+  | { kind: 'timeline' };
 
 interface SidebarProps {
   activeView: ActiveView;
@@ -56,7 +59,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               11AP Exam Mastery
             </div>
             <div className="brand-title">THE GREAT GATSBY</div>
-            <div className="brand-sub">15 Chapters • 110-Pt Exam Simulator</div>
+            <div className="brand-sub">15 Chapters • {TOTAL_EXAM_QUESTIONS}-Question Exam Simulator</div>
           </div>
           {mobileOpen && (
             <button
@@ -91,7 +94,15 @@ export const Sidebar: React.FC<SidebarProps> = ({
           onClick={() => selectAndClose({ kind: 'mock_exam' })}
         >
           <ClipboardCheck size={17} />
-          <span className="nav-ch-title">110-Question Mock Exam</span>
+          <span className="nav-ch-title">{TOTAL_EXAM_QUESTIONS}-Question Mock Exam</span>
+        </button>
+
+        <button
+          className={`nav-btn ${activeView.kind === 'timeline' ? 'active' : ''}`}
+          onClick={() => selectAndClose({ kind: 'timeline' })}
+        >
+          <ListOrdered size={17} />
+          <span className="nav-ch-title">Plot Sequencing Timeline</span>
         </button>
 
         <button
@@ -159,8 +170,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
           >
             <Sparkles size={14} /> Road to 100%
           </div>
-          Master all 15 chapters, drill your weak spots, and aim for 100/110+ on the
-          full timed simulator.
+          Master all 15 chapters, drill your weak spots, and aim for{' '}
+          {TOTAL_EXAM_QUESTIONS}/{TOTAL_EXAM_QUESTIONS} on the full timed simulator.
         </div>
       </nav>
     </aside>
