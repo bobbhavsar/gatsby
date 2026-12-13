@@ -6,7 +6,6 @@ import {
   Flame,
   Layers,
   LayoutDashboard,
-  ListOrdered,
   Sparkles,
   X
 } from 'lucide-react';
@@ -20,8 +19,7 @@ export type ActiveView =
   | { kind: 'mock_exam' }
   | { kind: 'type_drill'; filterType: string }
   | { kind: 'weak_spots' }
-  | { kind: 'flashcards' }
-  | { kind: 'timeline' };
+  | { kind: 'flashcards' };
 
 interface SidebarProps {
   activeView: ActiveView;
@@ -95,14 +93,6 @@ export const Sidebar: React.FC<SidebarProps> = ({
         >
           <ClipboardCheck size={17} />
           <span className="nav-ch-title">{TOTAL_EXAM_QUESTIONS}-Question Mock Exam</span>
-        </button>
-
-        <button
-          className={`nav-btn ${activeView.kind === 'timeline' ? 'active' : ''}`}
-          onClick={() => selectAndClose({ kind: 'timeline' })}
-        >
-          <ListOrdered size={17} />
-          <span className="nav-ch-title">Plot Sequencing Timeline</span>
         </button>
 
         <button

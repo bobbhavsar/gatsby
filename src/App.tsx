@@ -13,7 +13,6 @@ import { Dashboard } from './components/Dashboard';
 import { ChapterView } from './components/ChapterView';
 import { QuizEngine } from './components/QuizEngine';
 import { FlashcardsView } from './components/FlashcardsView';
-import { PlotTimelineView } from './components/PlotTimelineView';
 
 const STORAGE_KEY = 'gatsby-11ap-progress-v1';
 
@@ -190,14 +189,6 @@ export const App: React.FC = () => {
 
     if (activeView.kind === 'flashcards') {
       return <FlashcardsView />;
-    }
-
-    if (activeView.kind === 'timeline') {
-      return (
-        <PlotTimelineView
-          onStartDrill={() => handleSelectView({ kind: 'type_drill', filterType: 'plot_sequence' })}
-        />
-      );
     }
 
     return null;

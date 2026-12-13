@@ -130,74 +130,243 @@ export const chapters1to5: StudyChapter[] = [
     title: 'Plot Sequencing & Timeline',
     studyGuideBullet: 'General understanding of the order of the major events in the plot',
     subtitle:
-      'Chapter-by-chapter chronological mastery, plus a full-novel timeline, so you ace all 12 Plot Sequencing questions on the exam.',
+      'The whole story in the order it really happens: from James Gatz’s 1906 schedule to Nick’s last night on the beach, with the exact words of the novel.',
     keyTakeaways: [
-      'The novel spans the summer of 1922 (June to September), framed by Nick’s return to the Midwest two years later (1924).',
-      'Flashbacks are NOT in chronological order of the narrative: we learn about Gatsby & Daisy in 1917 (Ch. 4 & 8) and James Gatz’s youth with Dan Cody (Ch. 6 & 8) AFTER meeting Gatsby in Ch. 3.',
-      'Ch. 7 is the structural climax: Gatsby fires his servants -> broiling hot lunch at Buchanans’ -> Plaza Hotel confrontation -> Myrtle killed by Daisy in Gatsby’s yellow car -> Gatsby’s futile vigil outside Daisy’s house.'
+      'Two timelines run at once. Nick tells the story in the summer of 1922, but he keeps stopping to tell older stories: Dan Cody (Ch. 6), Louisville in October 1917 (Ch. 4 and 8), and Daisy’s wedding night in June 1919 (Ch. 4).',
+      'The novel’s present runs from the spring of 1922, when Nick moves East, to October 1922, when he leaves. Everything in Chapters 1–9 happens inside that one year.',
+      'Chapter 7 is one single day and the turning point of the whole book: the servants replaced, the lunch at the Buchanans’, the gas stop at Wilson’s garage, the Plaza Hotel, Myrtle’s death, and Gatsby’s watch outside Daisy’s house until four in the morning.',
+      'Chapter 9 has a strict order after the death: Wolfshiem’s letter, Slagle’s telephone call, Mr. Gatz on the third day, Klipspringer at night, Wolfshiem’s refusal on the morning of the funeral, the funeral, then Jordan and Tom.',
+      'The order carries the theme. Gatsby believes he can “repeat the past,” and the book ends with boats “borne back ceaselessly into the past.”',
+      'For the 6 Plot Sequencing questions, learn three fixed chains: the backstory (1906 → 1917 → 1919 → 1922), Chapter 7’s single day, and the funeral week of Chapter 9.'
     ],
     sections: [
       {
-        title: 'True Chronological Backstory (Before Summer 1922)',
-        badge: 'Pre-Novel Timeline',
+        title: 'How the Book Is Built: Two Timelines at Once',
+        badge: 'Method',
+        paragraphs: [
+          'Nick Carraway tells the story from memory, “two years later,” so he does not tell it in order. Chapter 1 begins with his own advice from his father, “Whenever you feel like criticizing any one, just remember that all the people in this world haven’t had the advantages that you’ve had,” and only then do we meet Daisy, Tom and Jordan, and only at the very end of the chapter do we first see Gatsby himself, “standing with his hands in his pockets regarding the silver pepper of the stars.”',
+          'The novel then moves forward in the summer of 1922, but it keeps reaching back. Chapter 4 breaks off in the middle of a July day so Jordan can tell the story of “One October day in nineteen-seventeen.” Chapter 6 stops the summer parties to give Gatsby’s real boyhood. Chapter 8 returns again to the Louisville street where Gatsby kissed Daisy. The last chapter returns to 1906, when a boy wrote “Rise from bed … 6.00 A.M.” in the back of a book.',
+          'So there are two orders to learn. The first is the order Nick writes in, Chapters 1 to 9 in a row. The second is the order the events really happened. The exam tests both, and the sequencing questions almost always mix the two.'
+        ]
+      },
+      {
+        title: 'The Backstory in True Order (1906–1921)',
+        badge: 'Before the Novel',
+        table: {
+          headers: ['When', 'What really happens', 'Exact words from the novel'],
+          rows: [
+            [
+              'September 12, 1906',
+              'A boy in North Dakota writes a daily schedule and a list of resolves on the last fly-leaf of his copy of Hopalong Cassidy. He is not yet Gatsby.',
+              '“Rise from bed … 6.00 A.M.” … “Study electricity, etc” … “Save $5.00 [crossed out] $3.00 per week” … “Be better to parents.”'
+            ],
+            [
+              'About a year later, age 17',
+              'James Gatz has dropped out of St. Olaf College after two weeks and is “loafing along the beach” of Lake Superior. He rows out to Dan Cody’s yacht Tuolomee to warn him of a wind, and gives his name as Jay Gatsby.',
+              '“He had changed it at the age of seventeen and at the specific moment that witnessed the beginning of his career.” “It was James Gatz who had been loafing along the beach that afternoon … but it was already Jay Gatsby who borrowed a rowboat.”'
+            ],
+            [
+              '1907–1912: five years with Cody',
+              'Gatsby is steward, mate, skipper, secretary and “jailor” on the Tuolomee. Cody’s drunken rages teach him to leave liquor alone. Cody dies, and the $25,000 left to Gatsby is lost through Ella Kaye’s legal trick.',
+              '“And it was from Cody that he inherited money—a legacy of twenty-five thousand dollars. He didn’t get it.”'
+            ],
+            [
+              '1915',
+              'Nick Carraway graduates from Yale, a quarter of a century after his father, and a few years later goes to the war.',
+              '“I graduated from New Haven in 1915, just a quarter of a century after my father.”'
+            ],
+            [
+              'October 1917',
+              'Lieutenant Jay Gatsby, stationed at Camp Taylor, meets eighteen-year-old Daisy Fay in Louisville. He lets her believe he comes from money like hers.',
+              '“One October day in nineteen-seventeen—” “He had certainly taken her under false pretenses.”'
+            ],
+            [
+              '1918',
+              'Gatsby sails for France and fights in the Argonne. Daisy goes back to her own life and begins to want “her life shaped now.”',
+              '“She wanted her life shaped now, immediately—and the decision must be made by some force—of love, of money, of unquestionable practicality—that was close at hand.”'
+            ],
+            [
+              'June 1919',
+              'The night before her wedding, Daisy is drunk on sauterne, tries to give back Tom’s pearls, and holds Gatsby’s letter until it falls apart in her wet hands. She marries Tom the next day at five o’clock.',
+              '“Take ’em downstairs and give ’em back to whoever they belong to. Tell ’em all Daisy’s change’ her mine!” “She wouldn’t let go of the letter … until it came to pieces like snow.”'
+            ],
+            [
+              '1919',
+              'Meyer Wolfshiem fixes the World’s Series. Gatsby, broke and out of the army, walks into Winebrenner’s poolroom, and Wolfshiem “made him.”',
+              '“He’s the man who fixed the World’s Series back in 1919.” “Start him! I made him.”'
+            ],
+            [
+              '1919',
+              'After the Armistice, Gatsby spends five months at Oxford in a program for army officers. This is the only truth behind “educated at Oxford.”',
+              '“It was an opportunity they gave to some of the officers after the Armistice … I can only remember that I was there for five months.”'
+            ],
+            [
+              '1919–1922',
+              'Gatsby goes back to Louisville once, for a week, and finds that Daisy has gone. He buys his West Egg mansion and waits five years for her to walk into one of his parties.',
+              '“He had waited five years and bought a mansion where he dispensed starlight to casual moths—so that he could ‘come over’ some afternoon to a stranger’s garden.”'
+            ]
+          ]
+        }
+      },
+      {
+        title: 'Act I — Chapters 1–3: Arrival, the Ashes, the Party',
+        badge: 'Spring to midsummer 1922',
         bullets: [
           {
-            label: '1906 (Sept 12)',
-            detail: 'Young James Gatz writes his "SCHEDULE" and "GENERAL RESOLVES" in the back of Hopalong Cassidy (Ch. 9).'
+            label: 'Chapter 1 — Dinner at East Egg, and the first sight of Gatsby',
+            detail:
+              'Nick moves from the Midwest to a small rented bungalow in West Egg for eighty dollars a month. He drives to East Egg to dine with his second cousin once removed, Daisy, and her husband Tom Buchanan, whose body Nick calls “a cruel body” with “two shining, arrogant eyes.” Jordan Baker is there, “slender” and cool, with “autumn-leaf yellow” hair. Tom takes a telephone call from “some woman in New York”; Jordan tells Nick the truth about it. Daisy speaks about her baby daughter: “I hope she’ll be a fool—that’s the best thing a girl can be in this world, a beautiful little fool.” Tom then delivers his racist speech about “The Rise of the Coloured Empires.” Nick goes home and sees his neighbour for the first time: “he stretched out his arms toward the dark water in a curious way, and far as I was from him I could have sworn he was trembling.” All Nick can see is “a single green light, minute and far away.”'
           },
           {
-            label: 'c. 1907 (Age 17)',
-            detail: 'Gatz drops out of St. Olaf College after 2 weeks; rows out to Dan Cody’s yacht Tuolomee on Lake Superior and reinvents himself as "Jay Gatsby"; sails with Cody for 5 years until Cody dies in Boston and Ella Kaye takes the fortune (Ch. 6).'
+            label: 'Chapter 2 — The Valley of Ashes and 158th Street',
+            detail:
+              'The next trip into New York takes Nick past the ash heaps: “about half way between West Egg and New York the motor-road hastily joins the railroad and runs beside it for a quarter of a mile.” This is “a valley of ashes—a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens,” watched over by the billboard of Doctor T. J. Eckleburg, whose eyes are “blue and gigantic—their retinas are one yard high.” Tom stops the train and insists: “I want to see you … Get on the next train.” At the garage George Wilson is “a blond, spiritless man, anæmic, and faintly handsome.” Myrtle “walked through her husband as if he were a ghost” and shakes Tom’s hand. In the 158th Street apartment, with Catherine, Mr. and Mrs. McKee and a bottle of whiskey, Myrtle buys a puppy and chants “Daisy! Daisy! Daisy!” Tom answers with “a short deft movement” that breaks her nose with his open hand.'
           },
           {
-            label: '1915',
-            detail: 'Nick Carraway graduates from Yale (New Haven), 25 years after his father (Ch. 1).'
-          },
-          {
-            label: 'October 1917',
-            detail: 'Lieutenant Jay Gatsby (Camp Taylor) meets 18-year-old Daisy Fay in Louisville; they fall deeply in love before he ships out to WWI (Ch. 4 & 8).'
-          },
-          {
-            label: '1918–1919',
-            detail: 'Gatsby fights in the Argonne Forest, earns a promotion to Major and a medal from Montenegro; spends 5 months at Oxford in an Armistice officer program (Ch. 4, 7, 8). Daisy marries Tom Buchanan in June 1919 after a drunken breakdown over Gatsby’s letter (Ch. 4).'
-          },
-          {
-            label: 'Post-1919',
-            detail: 'Penniless Gatsby returns to Louisville for a week, then meets Meyer Wolfshiem at Winebrenner’s poolroom in NYC and builds his bootlegging/bond fortune in 3 years (Ch. 5, 8, 9).'
+            label: 'Chapter 3 — The party, Owl Eyes, and the meeting',
+            detail:
+              'Nick is one of the few guests who was really invited: “A chauffeur in a uniform of robin’s-egg blue crossed my lawn early that Saturday morning with a surprisingly formal note.” In the “blue gardens” the guests “came and went like moths among the whisperings and the champagne and the stars.” Nick sits with Jordan, watches the drunk girls and the fights, and finds a man with “enormous owl-eyed spectacles” in the library, who is amazed that the books are real: “It’s a bona fide piece of printed matter … Knew when to stop too—didn’t cut the pages.” Later Nick talks with a stranger about the war and realizes the man is his host: “I’m Gatsby.” Gatsby smiles “much more than understandingly” and slips away to take a call from Philadelphia. Outside, a coupé has lost a wheel, and Owl Eyes is standing over it: “I wasn’t even trying.”'
           }
         ]
       },
       {
-        title: 'Chapter-by-Chapter Narrative Sequence (Summer 1922)',
-        badge: 'Chapters 1–9 Order',
+        title: 'Act II — Chapters 4–6: The Story Behind Gatsby',
+        badge: 'July 1922, with deep flashbacks',
+        bullets: [
+          {
+            label: 'Chapter 4 — The drive, Wolfshiem, and Jordan’s story',
+            detail:
+              'Gatsby drives Nick to New York in a “cream-colored” car and tells him a story full of holes: he is the son of “well-to-do people in this Middle Western city,” he was educated at Oxford, he lived in “San Francisco,” and he hunted big game. He shows a medal “Major Jay Gatsby … For Valour Extraordinary” and a photograph of Trinity Quad. When a policeman stops them, Gatsby waves a white card and the policeman tips his cap. At lunch Meyer Wolfshiem wears cuff buttons of “finest specimens of human molars,” calls Gatsby “an Oggsford man,” and offers Nick a “gonnegtion.” Later, at the Plaza, Jordan tells Nick about “One October day in nineteen-seventeen,” when Daisy and Lieutenant Gatsby fell in love, and about the night before Daisy’s wedding, when she tried to give back the pearls. Jordan ends with the request that sets up Chapter 5: Gatsby wants Nick to invite Daisy to tea.'
+          },
+          {
+            label: 'Chapter 5 — The tea reunion and the shirts',
+            detail:
+              'Gatsby offers Nick a “confidential” business on the side; Nick refuses. Gatsby then has Nick’s grass cut and sends over “a greenhouse” of flowers. The meeting happens at four o’clock in the rain. Gatsby arrives pale and sleepless in “a white flannel suit, silver shirt, and gold-colored tie,” and knocks the defunct clock off the mantel: it “took this moment to tilt dangerously at the pressure of his head,” and he catches it “with trembling fingers.” He tells Daisy, “It took me just three years to earn the money that bought it.” Nick leaves them alone for half an hour. When he comes back the rain has stopped, and Daisy is crying into Gatsby’s shirts: “They’re such beautiful shirts … It makes me sad because I’ve never seen such—such beautiful shirts before.” Afterwards Nick notices that “the colossal significance of that light had now vanished forever.”'
+          },
+          {
+            label: 'Chapter 6 — The truth about James Gatz, and Tom’s visit',
+            detail:
+              'A reporter comes to the door, and Nick finally tells Gatsby’s real story: “James Gatz—that was really, or at least legally, his name.” As a boy he had “invented just the sort of Jay Gatsby that a seventeen-year-old boy would be likely to invent,” and “sprang from his Platonic conception of himself.” At seventeen he rowed out to Dan Cody’s Tuolomee, worked five years for him, and lost the $25,000 Cody left him. In the novel’s present, Tom, Mr. Sloane and a woman in a brown riding habit ride over for a drink and leave while Gatsby is fetching his coat. Tom and Daisy then come to a party; Daisy is “appalled by West Egg.” Gatsby tells Nick, “Can’t repeat the past? Why of course you can!” Nick answers with the key image of Gatsby’s love: Gatsby “knew that when he kissed this girl, and forever wed his unutterable visions to her perishable breath, his mind would never romp again like the mind of God.”'
+          }
+        ]
+      },
+      {
+        title: 'Act III — Chapters 7–9: One Hot Day, and Everything After',
+        badge: 'Late summer to October 1922',
+        bullets: [
+          {
+            label: 'Chapter 7, morning — the servants, the lunch, the garage',
+            detail:
+              'Gatsby’s house goes dark: he has filled it with “Wolfshiem’s people” because “I wanted somebody who wouldn’t gossip. Daisy comes over quite often—in the afternoons.” On the hottest day of the summer Nick and Gatsby lunch at the Buchanans’ with Daisy, Jordan and Tom. Daisy tells Gatsby, “You always look so cool,” and Tom sees everything. Gatsby meets Pammy, who is “a beautiful little fool” of a girl in a white dress. On the way to town Tom takes the wheel of Gatsby’s yellow car and stops at Wilson’s garage for gas, where Myrtle watches from the window and mistakes Jordan for Tom’s wife.'
+          },
+          {
+            label: 'Chapter 7, afternoon — the Plaza Hotel',
+            detail:
+              'In the Plaza suite Tom attacks. He calls Gatsby “an Oxford man” and sneers, “Like hell he is! He wears a pink suit.” He exposes the money: “He and this Wolfshiem bought up a lot of side-street drug-stores here and in Chicago and sold grain alcohol over the counter.” Gatsby orders Daisy to say she never loved Tom. She says, “Oh, you want too much! … I love you now—isn’t that enough? I can’t help what’s past,” and then, “Even alone I can’t say I never loved Tom.” Tom tells her to go home with Gatsby: “Go on. He won’t annoy you.”'
+          },
+          {
+            label: 'Chapter 7, dusk — Myrtle’s death',
+            detail:
+              'Driving back, Daisy is at the wheel of Gatsby’s yellow car. Myrtle breaks out of the upstairs room, runs into the road, and is killed. Nick’s line fixes the moment: “So we drove on toward death through the cooling twilight.” The car does not stop. Tom, arriving behind them, finds his mistress dead and promises the police his own car is “a blue car, a coupé.” That night Gatsby keeps watch outside the Buchanans’ house until four o’clock. Nick looks through the pantry window and sees Tom and Daisy over cold fried chicken, with “an unmistakable air of natural intimacy,” as though “they were conspiring together.”'
+          },
+          {
+            label: 'Chapter 8 — The last morning and the murder',
+            detail:
+              'Nick cannot sleep. At dawn a taxi brings Gatsby to his door, and Gatsby tells the whole truth about Louisville and admits that Daisy was driving: “Of course I’ll say I was.” Nick leaves for work with the only compliment he ever gives him: “They’re a rotten crowd. You’re worth the whole damn bunch put together.” Gatsby asks the gardener not to drain the pool: “You know, old sport, I’ve never used that pool all summer?” That night Wilson showed Michaelis the silver dog leash he had found and told him, “You may fool me but you can’t fool God!” In the afternoon Wilson walks to West Egg, shoots Gatsby in the pool, and shoots himself. Nick’s verdict is one word: “the holocaust was complete.”'
+          },
+          {
+            label: 'Chapter 9 — The funeral week, and the last night',
+            detail:
+              'Two years later Nick writes it down. Wolfshiem answers Nick’s letter with a refusal: “I cannot get mixed up in this thing now.” Slagle telephones from Chicago: “Young Parke’s in trouble.” On the third day a telegram brings Henry C. Gatz, who shows Nick the 1906 schedule and says, “Jimmy always liked it better down East.” That night Klipspringer telephones, but only about “a pair of shoes I left there … They’re tennis shoes.” On the morning of the funeral Wolfshiem refuses in person, and at three o’clock nobody comes. At the grave Owl Eyes says, “The poor son-of-a-bitch.” In October Nick sees Jordan, then Tom on Fifth Avenue, who admits he told Wilson who owned the car: “I told him the truth.” Nick’s last night ends on the beach with “the fresh, green breast of the new world” and “boats against the current.”'
+          }
+        ]
+      },
+      {
+        title: 'The Order of the Book vs. the Order of Time',
+        badge: 'Sequencing cheat sheet',
         table: {
-          headers: ['Chapter', 'Key Events in Exact Order'],
+          headers: ['What Nick tells', 'Time it covers', 'What it makes us wait for'],
           rows: [
-            ['Chapter 1', 'Nick moves to West Egg -> Dinner at Tom & Daisy’s in East Egg with Jordan Baker -> Tom gets a phone call from his mistress -> Daisy’s "beautiful little fool" speech -> Nick returns home and sees Gatsby stretching his arms toward the green light.'],
-            ['Chapter 2', 'Valley of Ashes & Eckleburg’s eyes introduced -> Tom forces Nick off the train to meet George & Myrtle Wilson -> They go to the 158th St. apartment with Catherine & the McKees -> Myrtle buys a puppy -> Tom breaks Myrtle’s nose for shouting "Daisy!"'],
-            ['Chapter 3', 'Nick receives a formal invitation to Gatsby’s Saturday party -> Meets Jordan there -> They find Owl Eyes in the library ("real" uncut books) -> Nick meets Gatsby without realizing who he is -> Gatsby speaks privately with Jordan -> Car crash outside; Nick begins dating Jordan.'],
-            ['Chapter 4', 'Gatsby drives Nick to NYC in his cream Rolls-Royce, tells his fabricated "middle-west / San Francisco / Oxford" story, shows Montenegro medal & Oxford photo, waves white card to avoid speeding ticket -> Lunch with Meyer Wolfshiem -> Nick runs into Tom -> Jordan tells Nick about 1917 Louisville & asks him to host tea for Daisy.'],
-            ['Chapter 5', 'Gatsby offers Nick a "confidential" side-business (Nick refuses) -> Gatsby has Nick’s grass cut & sends a greenhouse of flowers -> Awkward reunion in the rain (broken/tilted clock) -> Gatsby tours his mansion with Daisy & throws silk/linen shirts -> Klipspringer plays piano.'],
-            ['Chapter 6', 'Reporter visits Gatsby -> Narrator reveals James Gatz’s true origin with Dan Cody -> Tom, Mr. Sloane & a lady stop by on horseback -> Tom & Daisy attend Gatsby’s party (Daisy dislikes West Egg) -> Gatsby tells Nick "Can’t repeat the past? Why of course you can!"'],
-            ['Chapter 7', 'Gatsby fires his servants (replaces with Wolfshiem’s people) -> Sweltering lunch at Buchanans’ (Pammy appears; Daisy says Gatsby looks "cool") -> Stop at Wilson’s garage for gas (Myrtle watches, mistakes Jordan for Tom’s wife) -> Plaza Hotel confrontation (Tom exposes Gatsby’s "drug stores"; Daisy falters) -> Daisy drives Gatsby’s yellow car and hits/kills Myrtle -> Nick peeks in pantry window at Tom & Daisy conspiring; Gatsby keeps futile vigil outside.'],
-            ['Chapter 8', 'Nick advises Gatsby to flee; Gatsby tells Nick the full truth about 1917 Daisy -> Nick leaves for work ("You’re worth the whole damn bunch put together") -> Flashback to George Wilson telling Michaelis "God sees everything" -> Wilson walks to West Egg, shoots Gatsby in the pool, and kills himself.'],
-            ['Chapter 9', 'Nick arranges the funeral alone (Tom & Daisy fled; Wolfshiem refuses; Klipspringer asks for tennis shoes) -> Henry C. Gatz arrives with Hopalong Cassidy schedule -> Only Nick, Mr. Gatz, Owl Eyes, minister & servants attend funeral -> Nick breaks up with Jordan & confronts Tom on Fifth Avenue -> Final night meditation on the beach ("boats against the current").']
+            ['Ch. 1: Dinner at East Egg, then Gatsby alone with the light', 'A June evening, 1922', 'The name “Gatsby” arrives before the man does'],
+            ['Ch. 2: The ash heaps, Wilson’s garage, the 158th Street flat', 'A day or two later', 'Gatsby is absent for a whole chapter'],
+            ['Ch. 3: The party, the library, “I’m Gatsby”', 'A Saturday night, midsummer', 'We learn of Daisy only through the green light'],
+            ['Ch. 4: The drive, Wolfshiem, Jordan’s story', 'A July day, 1922, plus October 1917 and June 1919', 'The love story is told by someone else, a year and a half after the fact'],
+            ['Ch. 5: The tea, the clock, the shirts', 'An afternoon a few days after Ch. 4', 'The dream is finally in the same room, and it shrinks'],
+            ['Ch. 6: James Gatz, Dan Cody, Tom’s visit, the party', 'The summer of 1922, plus 1906–1912', 'Gatsby’s boyhood arrives a full chapter after his love story'],
+            ['Ch. 7: The lunch, the Plaza, Myrtle’s death, the vigil', 'One single day and night', 'Everything after this day changes'],
+            ['Ch. 8: The confession, Wilson’s night, the pool', 'The next day', 'The 1917 story is told again, in Gatsby’s own words'],
+            ['Ch. 9: The calls, the funeral, Jordan, Tom, the beach', 'The following week, then October 1922', 'The 1906 schedule closes the circle back to the beginning']
           ]
         }
+      },
+      {
+        title: 'Why the Order Matters for the Exam',
+        badge: 'Analysis',
+        paragraphs: [
+          'Fitzgerald reveals Gatsby’s dream before he reveals Gatsby’s past. We see the green light and the parties first, so Gatsby looks like a myth. Only in Chapter 6 do we get the farm boy with the schedule, and only then does the reader see that the whole performance was built for one girl. A question that asks “when do we learn X” is really asking about this design.',
+          'The order also builds the tragedy. Nick tells us in Chapter 1 that Gatsby “turned out all right at the end,” and the novel then spends eight chapters proving how wrong that hope was. The last page returns to the Dutch sailors because the story of the summer of 1922 is only the newest version of a much older American story.',
+          'Finally, watch what Nick withholds. He does not tell us that Gatsby is a criminal until Chapter 4, does not tell us that Daisy was driving until Chapter 7, and does not tell us that Tom sent Wilson until Chapter 9. Each delay is a sequencing question waiting to be asked.'
+        ]
       }
     ],
     quotes: [
       {
+        text: '“He stretched out his arms toward the dark water in a curious way, and far as I was from him I could have sworn he was trembling.”',
+        speaker: 'Nick Carraway',
+        context: 'The first sight of Gatsby, alone on his lawn with the green light at the end of Chapter 1.',
+        ref: 'Chapter 1'
+      },
+      {
+        text: '“This is a valley of ashes—a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens.”',
+        speaker: 'Nick Carraway',
+        context: 'The first view of the ash heaps on the road to New York.',
+        ref: 'Chapter 2, p. 26'
+      },
+      {
+        text: '“Making a short deft movement, Tom Buchanan broke her nose with his open hand.”',
+        speaker: 'Nick Carraway',
+        context: 'The end of the 158th Street party, after Myrtle chants Daisy’s name.',
+        ref: 'Chapter 2, p. 41'
+      },
+      {
+        text: '“It’s a bona fide piece of printed matter. It fooled me. This fella’s a regular Belasco.”',
+        speaker: 'Owl Eyes',
+        context: 'In Gatsby’s library in Chapter 3, before Nick has met his host.',
+        ref: 'Chapter 3, p. 50'
+      },
+      {
+        text: '“Possibly it had occurred to him that the colossal significance of that light had now vanished forever.”',
+        speaker: 'Nick Carraway',
+        context: 'After the tea reunion, once Daisy is finally in the room.',
+        ref: 'Chapter 5, p. 100'
+      },
+      {
+        text: '“Can’t repeat the past?” he cried incredulously. “Why of course you can!”',
+        speaker: 'Jay Gatsby to Nick Carraway',
+        context: 'Gatsby’s answer to Nick’s warning, at the end of Chapter 6.',
+        ref: 'Chapter 6, p. 118'
+      },
+      {
         text: '“So we drove on toward death through the cooling twilight.”',
         speaker: 'Nick Carraway',
-        context: 'As Nick, Tom, and Jordan drive back from the Plaza Hotel toward the Valley of Ashes.',
+        context: 'The drive from the Plaza toward the Valley of Ashes, minutes before Myrtle is killed.',
         ref: 'Chapter 7, p. 145'
+      },
+      {
+        text: '“So we beat on, boats against the current, borne back ceaselessly into the past.”',
+        speaker: 'Nick Carraway',
+        context: 'The final line of the novel, after the Dutch sailors and the green light.',
+        ref: 'Chapter 9, p. 193'
       }
     ],
     examTraps: [
-      'TRAP: Does Nick meet Gatsby BEFORE or AFTER going to Myrtle’s apartment? AFTER — Myrtle’s apartment is Ch. 2; Gatsby’s first party where Nick meets him is Ch. 3.',
-      'TRAP: Does Gatsby’s reunion with Daisy at Nick’s house happen BEFORE or AFTER Tom stops by Gatsby’s house on horseback? BEFORE — Tea is Ch. 5; Tom on horseback is Ch. 6.',
-      'TRAP: When does Nick turn 30? On the exact day of the Plaza Hotel confrontation and Myrtle’s death in Ch. 7 (p. 145).'
+      'TRAP: Does Nick meet Gatsby before or after the evening at Myrtle’s flat? AFTER — the flat is Chapter 2 and the first meeting is at the party in Chapter 3, where Gatsby says “I’m Gatsby.”',
+      'TRAP: Does the tea reunion (Ch. 5) come before or after Tom rides over to Gatsby’s house? BEFORE — the tea is Chapter 5, and Tom and Mr. Sloane arrive on horseback in Chapter 6.',
+      'TRAP: Is Myrtle killed days after the Plaza scene? NO — both happen on the same day, on the drive home, as “we drove on toward death through the cooling twilight.”',
+      'TRAP: When does Klipspringer call about the tennis shoes? AFTER Mr. Gatz arrives, on the night before the funeral — not straight after the death, and not after the funeral.',
+      'TRAP: When does Wolfshiem refuse the funeral? TWICE — first in a letter early in the week, and again in person behind the door marked “The Swastika Holding Company” on the morning of the funeral.',
+      'TRAP: Do we learn about Dan Cody before or after Gatsby’s love story? AFTER — Daisy and Louisville come in Chapter 4; Cody and James Gatz come in Chapter 6.',
+      'TRAP: On which day does Nick turn thirty? On the day of the Plaza confrontation and Myrtle’s death in Chapter 7, when he thinks, “Thirty—the promise of a decade of loneliness.”'
     ]
   },
   {
