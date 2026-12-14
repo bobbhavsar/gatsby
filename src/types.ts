@@ -1,5 +1,6 @@
 export type QuestionType =
-  | 'quote_id'
+  | 'quote_speaker'
+  | 'quote_subject'
   | 'plot_sequence'
   | 'multiple_choice'
   | 'true_false'
@@ -15,7 +16,7 @@ export interface BaseQuestion {
 }
 
 export interface MultipleChoiceQuestion extends BaseQuestion {
-  type: 'multiple_choice' | 'quote_id' | 'symbolism_match';
+  type: 'multiple_choice' | 'quote_speaker' | 'quote_subject' | 'symbolism_match';
   quote?: string;
   options: string[];
   correctIndex: number;

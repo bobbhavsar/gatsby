@@ -349,7 +349,7 @@ export const multipleChoiceQuestions: MultipleChoiceQuestion[] = [
       'He leaves with Jordan Baker for a party in Westchester'
     ],
     correctIndex: 1,
-    explanation: 'Fifty feet from Gatsby’s door, a coupé loses a wheel on a wall; Owl Eyes insists "I wasn’t even trying [to drive]" because another drunk man was behind the wheel (Ch. 3, p. 59–60).',
+    explanation: 'Fifty feet from Gatsby’s door, a new coupé loses a wheel in the ditch. Owl Eyes first says, “I know very little about driving,” then insists, “I wasn’t even trying,” and finally admits, “I wasn’t driving. There’s another man in the car” (Ch. 3, p. 59–60).',
     textRef: 'Ch. 3, p. 59–60'
   },
   {

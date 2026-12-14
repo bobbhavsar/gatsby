@@ -3,6 +3,7 @@ import {
   AlertTriangle,
   ArrowLeft,
   ArrowRight,
+  BookMarked,
   BookOpen,
   CheckCircle2,
   Quote,
@@ -10,6 +11,7 @@ import {
 } from 'lucide-react';
 import { ExamQuestion, StudyChapter } from '../types';
 import { getQuestionsForChapter } from '../data/examQuestions';
+import { VOCAB_CHAPTERS, vocabularyByChapter } from '../data/vocabulary';
 import { QuizEngine } from './QuizEngine';
 
 interface ChapterViewProps {
@@ -38,7 +40,9 @@ export const ChapterView: React.FC<ChapterViewProps> = ({
   onQuizFinish
 }) => {
   const [showQuiz, setShowQuiz] = useState(false);
+  const [vocabChapter, setVocabChapter] = useState(1);
   const chapterQuestions: ExamQuestion[] = getQuestionsForChapter(chapter.id);
+  const vocabWords = vocabularyByChapter[vocabChapter] ?? [];
 
   return (
     <div>
@@ -260,6 +264,93 @@ export const ChapterView: React.FC<ChapterViewProps> = ({
           </div>
         </div>
       )}
+
+      {/* Vocabulary — reference only, not tested */}
+      <div className="deco-card" style={{ marginTop: 18 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+          <BookMarked size={18} color="var(--gold-light)" />
+          <h2 className="display-h2">Vocabulary</h2>
+          <span className="badge badge-gold">Reference · Not on the exam</span>
+        </div>
+        <p
+          style={{
+            color: 'var(--ivory-muted)',
+            fontSize: '0.88rem',
+            marginBottom: 12,
+            maxWidth: '70ch'
+          }}
+        >
+          Fitzgerald writes in the formal, old-fashioned English of 1925. These are the hard
+          words from the novel, in the order the book uses them. Pick a chapter to see the words
+          that appear there, what they mean, and why the word matters to the story.
+        </p>
+
+        <div
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            gap: 6,
+            marginBottom: 14
+          }}
+        >
+          {VOCAB_CHAPTERS.map((n) => {
+            const active = n === vocabChapter;
+            return (
+              <button
+                key={n}
+                onClick={() => setVocabChapter(n)}
+                aria-pressed={active}
+                style={{
+                  padding: '5px 12px',
+                  fontSize: '0.8rem',
+                  fontWeight: 600,
+                  letterSpacing: '0.02em',
+                  cursor: 'pointer',
+                  borderRadius: 'var(--radius-pill, 999px)',
+                  border: `1px solid ${active ? 'var(--gold)' : 'color-mix(in srgb, var(--gold) 30%, transparent)'}`,
+                  background: active ? 'var(--gold)' : 'transparent',
+                  color: active ? 'var(--btn-ink)' : 'var(--ivory-muted)'
+                }}
+              >
+                Ch. {n}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="study-table-wrap">
+          <table className="study-table">
+            <thead>
+              <tr>
+                <th style={{ width: '22%' }}>Word</th>
+                <th style={{ width: '32%' }}>Meaning</th>
+                <th>Where it appears and why it matters</th>
+              </tr>
+            </thead>
+            <tbody>
+              {vocabWords.map((v) => (
+                <tr key={v.word}>
+                  <td>
+                    <span style={{ fontWeight: 700, color: 'var(--gold-light)' }}>{v.word}</span>
+                    <div
+                      style={{
+                        fontSize: '0.74rem',
+                        color: 'var(--ivory-muted)',
+                        fontWeight: 400,
+                        fontStyle: 'italic'
+                      }}
+                    >
+                      {v.type}
+                    </div>
+                  </td>
+                  <td style={{ color: 'var(--ivory)' }}>{v.meaning}</td>
+                  <td style={{ color: 'var(--ivory-muted)' }}>{v.usage}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
 
       {/* Chapter Practice Quiz */}
       <div className="deco-divider">

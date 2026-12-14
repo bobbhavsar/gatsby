@@ -15,7 +15,8 @@ export const allExamQuestions: ExamQuestion[] = [
 export const TOTAL_EXAM_QUESTIONS = allExamQuestions.length;
 
 export const QUESTION_TYPE_LABELS: Record<QuestionType, string> = {
-  quote_id: 'Quote Identification',
+  quote_speaker: 'Who Said This?',
+  quote_subject: 'Who Is Being Described?',
   plot_sequence: 'Plot Sequencing',
   multiple_choice: 'Multiple Choice',
   true_false: 'True / False',
@@ -24,8 +25,12 @@ export const QUESTION_TYPE_LABELS: Record<QuestionType, string> = {
 
 const BLUEPRINT_NOTES: { type: QuestionType; description: string }[] = [
   {
-    type: 'quote_id',
-    description: 'Identify speakers, subjects, and context of pivotal textual quotes.'
+    type: 'quote_speaker',
+    description: 'Read a pivotal quote and name the character who says it.'
+  },
+  {
+    type: 'quote_subject',
+    description: 'Read a description from the novel and name the character described.'
   },
   {
     type: 'plot_sequence',

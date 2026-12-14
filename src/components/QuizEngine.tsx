@@ -177,7 +177,8 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
 
   const handleSubmitAll = () => {
     const byType: Record<QuestionType, { score: number; total: number }> = {
-      quote_id: { score: 0, total: 0 },
+      quote_speaker: { score: 0, total: 0 },
+      quote_subject: { score: 0, total: 0 },
       plot_sequence: { score: 0, total: 0 },
       multiple_choice: { score: 0, total: 0 },
       true_false: { score: 0, total: 0 },
@@ -243,7 +244,8 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
     const total = questions.length;
     let score = 0;
     const byType: Record<QuestionType, { score: number; total: number }> = {
-      quote_id: { score: 0, total: 0 },
+      quote_speaker: { score: 0, total: 0 },
+      quote_subject: { score: 0, total: 0 },
       plot_sequence: { score: 0, total: 0 },
       multiple_choice: { score: 0, total: 0 },
       true_false: { score: 0, total: 0 },
@@ -357,9 +359,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
                   )}
                 </div>
 
-                {q.type !== 'quote_id' && (
-                  <div style={{ fontWeight: 600, marginBottom: 6 }}>{q.prompt}</div>
-                )}
+                <div style={{ fontWeight: 600, marginBottom: 6 }}>{q.prompt}</div>
                 {'quote' in q && q.quote && (
                   <div className="quote-block" style={{ margin: '8px 0' }}>
                     <div className="quote-text" style={{ fontSize: '1.02rem' }}>
@@ -497,12 +497,10 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
         </div>
       )}
 
-      {/* Question Prompt — quote identification shows the quote only */}
-      {currentQ.type !== 'quote_id' && (
-        <div style={{ fontSize: '1.05rem', fontWeight: 600, color: 'var(--ink-strong)', marginBottom: 12 }}>
-          {currentQ.prompt}
-        </div>
-      )}
+      {/* Question Prompt */}
+      <div style={{ fontSize: '1.05rem', fontWeight: 600, color: 'var(--ink-strong)', marginBottom: 12 }}>
+        {currentQ.prompt}
+      </div>
 
       {'quote' in currentQ && currentQ.quote && (
         <div className="quote-block" style={{ marginBottom: 16 }}>
@@ -528,7 +526,8 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
 
       {/* Answer Controls */}
       {(currentQ.type === 'multiple_choice' ||
-        currentQ.type === 'quote_id' ||
+        currentQ.type === 'quote_speaker' ||
+        currentQ.type === 'quote_subject' ||
         currentQ.type === 'symbolism_match') && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           {(optionOrders[currentQ.id] || currentQ.options.map((_, i) => i)).map(

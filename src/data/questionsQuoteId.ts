@@ -1,272 +1,301 @@
 import { MultipleChoiceQuestion } from '../types';
 
-/** 22 Quote Identification Questions — exact exam proportion */
+/**
+ * 22 Quote Identification Questions — exact exam proportion.
+ * Split into two types: 11 "Who Said This?" + 11 "Who Is Being Described?"
+ * Every quote is checked against the novel's text.
+ */
 export const quoteIdQuestions: MultipleChoiceQuestion[] = [
+  // ───────────────────────── Who Said This? ─────────────────────────
   {
     id: 'qid-1',
     chapterId: 'ch-6-pov',
-    type: 'quote_id',
-    prompt: 'Who spoke these opening words of advice to Nick Carraway?',
-    quote: '“Whenever you feel like criticizing any one, just remember that all the people in this world haven’t had the advantages that you’ve had.”',
+    type: 'quote_speaker',
+    prompt: 'Who said this?',
+    quote:
+      '“Whenever you feel like criticizing anyone, just remember that all the people in this world haven’t had the advantages that you’ve had.”',
     options: ['Nick’s father', 'Jay Gatsby', 'Tom Buchanan', 'Nick’s great-uncle'],
     correctIndex: 0,
-    explanation: 'Nick quotes his father in the very first paragraph of Chapter 1 (p. 3), establishing his claimed habit of reserving judgment.',
+    explanation:
+      'Nick quotes the advice his father gave him in the opening pages of Ch. 1. He says it made him “inclined to reserve all judgements.”',
     textRef: 'Ch. 1, p. 3'
   },
   {
     id: 'qid-2',
     chapterId: 'ch-1-characters',
-    type: 'quote_id',
-    prompt: 'Who makes this cynical remark about her newborn daughter?',
-    quote: '“All right, I’m glad it’s a girl. And I hope she’ll be a fool—that’s the best thing a girl can be in this world, a beautiful little fool.”',
+    type: 'quote_speaker',
+    prompt: 'Who says this about her own daughter?',
+    quote:
+      '“All right, I’m glad it’s a girl. And I hope she’ll be a fool—that’s the best thing a girl can be in this world, a beautiful little fool.”',
     options: ['Jordan Baker', 'Daisy Buchanan', 'Myrtle Wilson', 'Catherine'],
     correctIndex: 1,
-    explanation: 'Daisy tells Nick this on the porch in Ch. 1 (p. 20), explaining how she felt waking up from ether after Pammy’s birth while Tom was "God knows where."',
+    explanation:
+      'Daisy says this on the porch in Ch. 1 while telling Nick about waking from ether after Pammy was born, with Tom “God knows where.”',
     textRef: 'Ch. 1, p. 20'
   },
   {
     id: 'qid-3',
-    chapterId: 'ch-1-characters',
-    type: 'quote_id',
-    prompt: 'Who is Nick describing in this passage?',
-    quote: '“Two shining, arrogant eyes had established dominance over his face and gave him the appearance of always leaning aggressively forward... It was a body capable of enormous leverage—a cruel body.”',
-    options: ['George Wilson', 'Jay Gatsby', 'Tom Buchanan', 'Meyer Wolfshiem'],
-    correctIndex: 2,
-    explanation: 'Nick describes Tom Buchanan standing on his East Egg front porch in riding clothes in Ch. 1 (p. 9).',
-    textRef: 'Ch. 1, p. 9'
-  },
-  {
-    id: 'qid-4',
     chapterId: 'ch-5-setting',
-    type: 'quote_id',
-    prompt: 'Which character delivers this racist diatribe at dinner?',
-    quote: '“Civilization’s going to pieces... Have you read ‘The Rise of the Coloured Empires’ by this man Goddard? ... if we don’t look out the white race will be—will be utterly submerged.”',
+    type: 'quote_speaker',
+    prompt: 'Who delivers this outburst at dinner?',
+    quote:
+      '“Civilization’s going to pieces... Have you read The Rise of the Coloured Empires by this man Goddard? ... if we don’t look out the white race will be—will be utterly submerged.”',
     options: ['Tom Buchanan', 'Nick Carraway', 'Mr. Sloane', 'George Wilson'],
     correctIndex: 0,
-    explanation: 'Tom Buchanan erupts with this white supremacist argument during dinner in Ch. 1 (p. 15–16).',
+    explanation:
+      'Tom breaks out with this racist argument during dinner at East Egg in Ch. 1, after Nick asks him to talk about crops.',
     textRef: 'Ch. 1, p. 15–16'
   },
   {
-    id: 'qid-5',
+    id: 'qid-4',
     chapterId: 'ch-10-tom-myrtle',
-    type: 'quote_id',
-    prompt: 'Who is described in this passage at the garage?',
-    quote: '“She smiled slowly and walking through her husband as if he were a ghost shook hands with Tom, looking him flush in the eye.”',
-    options: ['Daisy Buchanan', 'Catherine', 'Myrtle Wilson', 'Lucille McKee'],
+    type: 'quote_speaker',
+    prompt: 'Who thinks this during her first ride with Tom?',
+    quote:
+      '“All I kept thinking about, over and over, was ‘You can’t live forever; you can’t live forever.’”',
+    options: ['Jordan Baker', 'Daisy Buchanan', 'Myrtle Wilson', 'Catherine'],
     correctIndex: 2,
-    explanation: 'Myrtle Wilson ignores George Wilson completely as she greets Tom in Ch. 2 (p. 29).',
-    textRef: 'Ch. 2, p. 29'
+    explanation:
+      'Myrtle tells Nick how she met Tom at the station and then rode with him in a taxi: “I was so excited that when I got into a taxi with him I didn’t hardly know I wasn’t getting into a subway train.”',
+    textRef: 'Ch. 2, p. 40'
+  },
+  {
+    id: 'qid-5',
+    chapterId: 'ch-9-owl-eyes',
+    type: 'quote_speaker',
+    prompt: 'Who says this in Gatsby’s library?',
+    quote:
+      '“It’s a bona-fide piece of printed matter. It fooled me. This fella’s a regular Belasco. It’s a triumph. What thoroughness! What realism! Knew when to stop too—didn’t cut the pages.”',
+    options: ['Klipspringer', 'Owl Eyes', 'Nick Carraway', 'Meyer Wolfshiem'],
+    correctIndex: 1,
+    explanation:
+      'Owl Eyes is amazed that the library books are real, but he sees that Gatsby never cut the pages—so they were never read.',
+    textRef: 'Ch. 3, p. 50'
   },
   {
     id: 'qid-6',
     chapterId: 'ch-6-pov',
-    type: 'quote_id',
-    prompt: 'Who reflects on his dual role as participant and observer with these words?',
-    quote: '“I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life.”',
-    options: ['Jay Gatsby', 'Nick Carraway', 'Owl Eyes', 'Chester McKee'],
-    correctIndex: 1,
-    explanation: 'Nick says this while drinking at Tom and Myrtle’s 158th Street apartment in Ch. 2 (p. 39).',
-    textRef: 'Ch. 2, p. 39'
-  },
-  {
-    id: 'qid-7',
-    chapterId: 'ch-10-tom-myrtle',
-    type: 'quote_id',
-    prompt: 'Who repeats this phrase in her mind when she first meets Tom on the train?',
-    quote: '“All I kept thinking about, over and over, was ‘You can’t live forever, you can’t live forever.’”',
-    options: ['Jordan Baker', 'Daisy Buchanan', 'Myrtle Wilson', 'Catherine'],
-    correctIndex: 2,
-    explanation: 'Myrtle tells Nick the story of meeting Tom in patent leather shoes on the train in Ch. 2 (p. 40).',
-    textRef: 'Ch. 2, p. 40'
-  },
-  {
-    id: 'qid-8',
-    chapterId: 'ch-9-owl-eyes',
-    type: 'quote_id',
-    prompt: 'Who speaks these excited words in Gatsby’s Gothic library?',
-    quote: '“See! It’s a bona fide piece of printed matter. It fooled me. This fella’s a regular Belasco. It’s a triumph. What thoroughness! What realism! Knew when to stop too—didn’t cut the pages.”',
-    options: ['Klipspringer', 'Owl Eyes', 'Nick Carraway', 'Meyer Wolfshiem'],
-    correctIndex: 1,
-    explanation: 'Owl Eyes is amazed that Gatsby’s books are real printed volumes, yet notes their pages are uncut (Ch. 3, p. 50).',
-    textRef: 'Ch. 3, p. 50'
-  },
-  {
-    id: 'qid-9',
-    chapterId: 'ch-1-characters',
-    type: 'quote_id',
-    prompt: 'Who insists on this philosophy about careless driving?',
-    quote: '“They’ll keep out of my way... It takes two to make an accident.”',
-    options: ['Daisy Buchanan', 'Myrtle Wilson', 'Jordan Baker', 'Tom Buchanan'],
-    correctIndex: 2,
-    explanation: 'Jordan Baker tells Nick this after nearly hitting a workman’s coat button with her car (Ch. 3, p. 64).',
-    textRef: 'Ch. 3, p. 64'
-  },
-  {
-    id: 'qid-10',
-    chapterId: 'ch-6-pov',
-    type: 'quote_id',
-    prompt: 'Who makes this famous claim at the end of Chapter 3?',
-    quote: '“Every one suspects himself of at least one of the cardinal virtues, and this is mine: I am one of the few honest people that I have ever known.”',
+    type: 'quote_speaker',
+    prompt: 'Who says this at the end of Chapter 3?',
+    quote:
+      '“Everyone suspects himself of at least one of the cardinal virtues, and this is mine: I am one of the few honest people that I have ever known.”',
     options: ['Jay Gatsby', 'Nick Carraway', 'Jordan Baker', 'George Wilson'],
     correctIndex: 1,
-    explanation: 'Nick declares himself one of the few honest people he has ever known right after noting Jordan’s dishonesty (Ch. 3, p. 65).',
+    explanation:
+      'Nick claims honesty right after he calls Jordan “incurably dishonest” and admits he must break off a “vague understanding” back home.',
     textRef: 'Ch. 3, p. 65'
   },
   {
-    id: 'qid-11',
+    id: 'qid-7',
     chapterId: 'ch-8-gatsby-money',
-    type: 'quote_id',
-    prompt: 'Who says this about Jay Gatsby during lunch in Manhattan?',
-    quote: '“He’s an Oggsford man... Fine fellow, isn’t he? Handsome to look at and a perfect gentleman... He would never so much as look at a friend’s wife.”',
+    type: 'quote_speaker',
+    prompt: 'Who says this about Gatsby during lunch in New York?',
+    quote:
+      '“Fine fellow, isn’t he? Handsome to look at and a perfect gentleman... He’s an Oggsford man... He would never so much as look at a friend’s wife.”',
     options: ['Tom Buchanan', 'Meyer Wolfshiem', 'Dan Cody', 'Nick Carraway'],
     correctIndex: 1,
-    explanation: 'Meyer Wolfshiem praises Gatsby to Nick in Ch. 4 (p. 77–78), ironically claiming Gatsby would never look at a friend’s wife.',
-    textRef: 'Ch. 4, p. 77–78'
+    explanation:
+      'Meyer Wolfshiem praises Gatsby to Nick in Ch. 4. The claim that Gatsby would never look at a friend’s wife is bitterly ironic.',
+    textRef: 'Ch. 4, p. 77'
   },
   {
-    id: 'qid-12',
-    chapterId: 'ch-12-tom-daisy',
-    type: 'quote_id',
-    prompt: 'Who cries these words half an hour before her bridal dinner?',
-    quote: '“Take ‘em downstairs and give ‘em back to whoever they belong to. Tell ‘em all Daisy’s change’ her mine!”',
-    options: [
-      'Jordan Baker, at the wedding',
-      'Daisy Fay, the bride',
-      'Myrtle Wilson, the mistress',
-      'Catherine, Myrtle’s sister'
-    ],
-    correctIndex: 1,
-    explanation: 'Jordan recalls finding Daisy drunk with a bottle of sauterne, Gatsby’s letter, and Tom’s $350,000 pearls in a waste-basket (Ch. 4, p. 82).',
-    textRef: 'Ch. 4, p. 82'
-  },
-  {
-    id: 'qid-13',
+    id: 'qid-8',
     chapterId: 'ch-11-gatsby-daisy',
-    type: 'quote_id',
-    prompt: 'Who sobs into a pile of colorful garments with these words?',
-    quote: '“They’re such beautiful shirts. It makes me sad because I’ve never seen such—such beautiful shirts before.”',
+    type: 'quote_speaker',
+    prompt: 'Who cries over Gatsby’s shirts?',
+    quote:
+      '“They’re such beautiful shirts. It makes me sad because I’ve never seen such—such beautiful shirts before.”',
     options: ['Myrtle Wilson', 'Jordan Baker', 'Daisy Buchanan', 'Lucille McKee'],
     correctIndex: 2,
-    explanation: 'Daisy cries stormily into Gatsby’s heap of sheer linen, silk, and flannel shirts in Ch. 5 (p. 99).',
+    explanation:
+      'Daisy bends her head into the heap of shirts and cries “stormily” in Ch. 5, when Gatsby shows her his house.',
     textRef: 'Ch. 5, p. 99'
   },
   {
-    id: 'qid-14',
-    chapterId: 'ch-7-gatsby-background',
-    type: 'quote_id',
-    prompt: 'Who is described as springing from his "Platonic conception of himself"?',
-    quote: '“The truth was that Jay Gatsby, of West Egg, Long Island, sprang from his Platonic conception of himself. He was a son of God...”',
-    options: [
-      'Nick Carraway, the narrator',
-      'Jay Gatsby, born James Gatz',
-      'Tom Buchanan of East Egg',
-      'Dan Cody, the yachtsman'
-    ],
-    correctIndex: 1,
-    explanation: 'Nick reveals James Gatz’s self-invention at age 17 on Lake Superior in Ch. 6 (p. 105).',
-    textRef: 'Ch. 6, p. 105'
-  },
-  {
-    id: 'qid-15',
-    chapterId: 'ch-11-gatsby-daisy',
-    type: 'quote_id',
-    prompt: 'Who delivers this famous exchange?',
-    quote: '“‘You can’t repeat the past.’ / ‘Can’t repeat the past?’ he cried incredulously. ‘Why of course you can!’”',
-    options: [
-      'Tom Buchanan to Daisy',
-      'Nick Carraway to Jay Gatsby',
-      'Jordan Baker to Nick Carraway',
-      'George Wilson to Myrtle'
-    ],
-    correctIndex: 1,
-    explanation: 'Nick warns Gatsby not to ask too much of Daisy, and Gatsby insists he can repeat the past (Ch. 6, p. 118).',
-    textRef: 'Ch. 6, p. 118'
-  },
-  {
-    id: 'qid-16',
+    id: 'qid-9',
     chapterId: 'ch-4-symbols',
-    type: 'quote_id',
-    prompt: 'Who makes this sudden observation about Daisy’s voice?',
+    type: 'quote_speaker',
+    prompt: 'Who says this about Daisy’s voice?',
     quote: '“Her voice is full of money.”',
     options: ['Nick Carraway', 'Tom Buchanan', 'Jay Gatsby', 'Jordan Baker'],
     correctIndex: 2,
-    explanation: 'Gatsby says this suddenly in Ch. 7 (p. 128), and Nick realizes it explains the "inexhaustible charm" of Daisy’s voice.',
+    explanation:
+      'Gatsby says this “suddenly” in Ch. 7. Nick then understands the “inexhaustible charm” of Daisy’s voice: it is full of money.',
     textRef: 'Ch. 7, p. 128'
   },
   {
-    id: 'qid-17',
-    chapterId: 'ch-11-gatsby-daisy',
-    type: 'quote_id',
-    prompt: 'Who cries these words during the Plaza Hotel confrontation?',
-    quote: '“Oh, you want too much! I love you now—isn’t that enough? I can’t help what’s past.”',
-    options: ['Myrtle Wilson', 'Jordan Baker', 'Daisy Buchanan', 'Catherine'],
-    correctIndex: 2,
-    explanation: 'Daisy breaks down when Gatsby demands she tell Tom she never loved him (Ch. 7, p. 141).',
-    textRef: 'Ch. 7, p. 141'
-  },
-  {
-    id: 'qid-18',
+    id: 'qid-10',
     chapterId: 'ch-4-symbols',
-    type: 'quote_id',
-    prompt: 'Who says "God sees everything" while staring at the billboard eyes of Doctor T. J. Eckleburg?',
-    quote: '“You may fool me but you can’t fool God! ... God sees everything.”',
+    type: 'quote_speaker',
+    prompt: 'Who says this while staring at Doctor T. J. Eckleburg’s eyes?',
+    quote: '“You may fool me, but you can’t fool God! ... God sees everything.”',
     options: ['Michaelis', 'George Wilson', 'Tom Buchanan', 'Henry C. Gatz'],
     correctIndex: 1,
-    explanation: 'George Wilson stares at Eckleburg’s eyes in the dawn after Myrtle’s death; Michaelis gently reminds him "That’s an advertisement" (Ch. 8, p. 170–171).',
+    explanation:
+      'George Wilson says this at dawn after Myrtle’s death. Michaelis sees that Wilson is looking at the old billboard and tells him, “That’s an advertisement.”',
     textRef: 'Ch. 8, p. 170'
   },
   {
-    id: 'qid-19',
+    id: 'qid-11',
+    chapterId: 'ch-13-ending-irony',
+    type: 'quote_speaker',
+    prompt: 'Who says this at Gatsby’s funeral?',
+    quote:
+      '“‘Why, my God! they used to go there by the hundreds.’ ... ‘The poor son-of-a-bitch,’ he said.”',
+    options: ['Henry C. Gatz', 'Nick Carraway', 'Owl Eyes', 'The Lutheran minister'],
+    correctIndex: 2,
+    explanation:
+      'Owl Eyes is the only former party guest at the funeral in Ch. 9. He takes off his glasses and wipes them before he speaks.',
+    textRef: 'Ch. 9, p. 187'
+  },
+
+  // ───────────────────── Who Is Being Described? ─────────────────────
+  {
+    id: 'qid-12',
     chapterId: 'ch-1-characters',
-    type: 'quote_id',
-    prompt: 'Who shouts this final compliment to Gatsby across the lawn?',
-    quote: '“They’re a rotten crowd. You’re worth the whole damn bunch put together.”',
-    options: ['Owl Eyes', 'Nick Carraway', 'Meyer Wolfshiem', 'Klipspringer'],
+    type: 'quote_subject',
+    prompt: 'Who is being described?',
+    quote:
+      '“Two shining arrogant eyes had established dominance over his face and gave him the appearance of always leaning aggressively forward... It was a body capable of enormous leverage—a cruel body.”',
+    options: ['George Wilson', 'Jay Gatsby', 'Tom Buchanan', 'Meyer Wolfshiem'],
+    correctIndex: 2,
+    explanation:
+      'Nick describes Tom Buchanan in riding clothes on the front porch of his East Egg house in Ch. 1.',
+    textRef: 'Ch. 1, p. 9'
+  },
+  {
+    id: 'qid-13',
+    chapterId: 'ch-1-characters',
+    type: 'quote_subject',
+    prompt: 'Who is being described?',
+    quote:
+      '“She was a slender, small-breasted girl, with an erect carriage, which she accentuated by throwing her body backward at the shoulders like a young cadet.”',
+    options: ['Daisy Buchanan', 'Jordan Baker', 'Myrtle Wilson', 'Lucille McKee'],
     correctIndex: 1,
-    explanation: 'Nick shouts this to Gatsby on the morning of Gatsby’s death—the only compliment Nick ever gives him (Ch. 8, p. 164).',
-    textRef: 'Ch. 8, p. 164'
+    explanation:
+      'Nick describes Jordan Baker at the Buchanans’ dinner in Ch. 1, right after he enjoys looking at her.',
+    textRef: 'Ch. 1, p. 14'
+  },
+  {
+    id: 'qid-14',
+    chapterId: 'ch-1-characters',
+    type: 'quote_subject',
+    prompt: 'Who is being described?',
+    quote:
+      '“Her face was sad and lovely with bright things in it, bright eyes and a bright passionate mouth, but there was an excitement in her voice that men who had cared for her found difficult to forget.”',
+    options: ['Jordan Baker', 'Daisy Buchanan', 'Myrtle Wilson', 'Catherine'],
+    correctIndex: 1,
+    explanation:
+      'Nick describes Daisy in Ch. 1. He goes on to call her voice “a singing compulsion, a whispered ‘Listen.’”',
+    textRef: 'Ch. 1, p. 12'
+  },
+  {
+    id: 'qid-15',
+    chapterId: 'ch-10-tom-myrtle',
+    type: 'quote_subject',
+    prompt: 'Who is being described at the garage?',
+    quote:
+      '“She smiled slowly and, walking through her husband as if he were a ghost, shook hands with Tom, looking him flush in the eye.”',
+    options: ['Daisy Buchanan', 'Catherine', 'Myrtle Wilson', 'Lucille McKee'],
+    correctIndex: 2,
+    explanation:
+      'Myrtle Wilson ignores George completely when Tom and Nick stop for gas in Ch. 2.',
+    textRef: 'Ch. 2, p. 25'
+  },
+  {
+    id: 'qid-16',
+    chapterId: 'ch-10-tom-myrtle',
+    type: 'quote_subject',
+    prompt: 'Who is being described?',
+    quote:
+      '“He was a blond, spiritless man, anaemic, and faintly handsome. When he saw us a damp gleam of hope sprang into his light blue eyes.”',
+    options: ['Chester McKee', 'George Wilson', 'Michaelis', 'Jay Gatsby'],
+    correctIndex: 1,
+    explanation:
+      'George Wilson appears in the doorway of his garage in Ch. 2, wiping his hands on a piece of waste.',
+    textRef: 'Ch. 2, p. 25'
+  },
+  {
+    id: 'qid-17',
+    chapterId: 'ch-10-tom-myrtle',
+    type: 'quote_subject',
+    prompt: 'Who is being described?',
+    quote:
+      '“She was a slender, worldly girl of about thirty, with a solid, sticky bob of red hair, and a complexion powdered milky white.”',
+    options: ['Jordan Baker', 'Catherine', 'Myrtle Wilson', 'Daisy Buchanan'],
+    correctIndex: 1,
+    explanation:
+      'Catherine, Myrtle’s sister, arrives at the 158th Street apartment in Ch. 2. Nick says her eyebrows were “drawn out at the corners.”',
+    textRef: 'Ch. 2, p. 30'
+  },
+  {
+    id: 'qid-18',
+    chapterId: 'ch-9-owl-eyes',
+    type: 'quote_subject',
+    prompt: 'Who is being described?',
+    quote:
+      '“A stout, middle-aged man, with enormous owl-eyed spectacles, was sitting somewhat drunk on the edge of a great table, staring with unsteady concentration at the shelves of books.”',
+    options: ['Klipspringer', 'Meyer Wolfshiem', 'Owl Eyes', 'Nick Carraway'],
+    correctIndex: 2,
+    explanation:
+      'Nick finds this man in Gatsby’s Gothic library in Ch. 3. The party guests call him Owl Eyes.',
+    textRef: 'Ch. 3, p. 45'
+  },
+  {
+    id: 'qid-19',
+    chapterId: 'ch-7-gatsby-background',
+    type: 'quote_subject',
+    prompt: 'Who is being described?',
+    quote:
+      '“He smiled understandingly—much more than understandingly. It was one of those rare smiles with a quality of eternal reassurance in it, that you may come across four or five times in life.”',
+    options: ['Tom Buchanan', 'Jay Gatsby', 'Jordan Baker', 'Meyer Wolfshiem'],
+    correctIndex: 1,
+    explanation:
+      'Nick describes Gatsby’s smile at the first party in Ch. 3. The smile is part of the “Platonic conception” of himself that Gatsby built.',
+    textRef: 'Ch. 3, p. 48'
   },
   {
     id: 'qid-20',
-    chapterId: 'ch-13-ending-irony',
-    type: 'quote_id',
-    prompt: 'Who says this at Gatsby’s rainy graveside?',
-    quote: '“‘Why, my God! they used to go there by the hundreds.’ ... ‘The poor son-of-a-bitch,’ he said.”',
-    options: ['Henry C. Gatz', 'Nick Carraway', 'Owl Eyes', 'The Lutheran minister'],
-    correctIndex: 2,
-    explanation: 'Owl Eyes, the sole party guest to attend Gatsby’s funeral, speaks this epitaph in Ch. 9 (p. 187).',
-    textRef: 'Ch. 9, p. 187'
+    chapterId: 'ch-7-gatsby-background',
+    type: 'quote_subject',
+    prompt: 'Who is being described?',
+    quote:
+      '“...a product of the Nevada silver fields, of the Yukon, of every rush for metal since seventy-five.”',
+    options: ['Dan Cody', 'Meyer Wolfshiem', 'Henry C. Gatz', 'George Wilson'],
+    correctIndex: 0,
+    explanation:
+      'Nick describes Dan Cody in Ch. 6. Gatsby rowed out to Cody’s yacht, the Tuolomee, when he was seventeen.',
+    textRef: 'Ch. 6, p. 100'
   },
   {
     id: 'qid-21',
-    chapterId: 'ch-12-tom-daisy',
-    type: 'quote_id',
-    prompt: 'Who is Nick condemning in this famous passage?',
-    quote: '“They were careless people, Tom and Daisy—they smashed up things and creatures and then retreated back into their money or their vast carelessness...”',
-    options: [
-      'Gatsby and Wolfshiem',
-      'Tom and Daisy Buchanan',
-      'Jordan Baker and Klipspringer',
-      'George and Myrtle Wilson'
-    ],
-    correctIndex: 1,
-    explanation: 'Nick passes this final verdict on Tom and Daisy after encountering Tom on Fifth Avenue in October (Ch. 9, p. 191).',
-    textRef: 'Ch. 9, p. 191'
+    chapterId: 'ch-13-ending-irony',
+    type: 'quote_subject',
+    prompt: 'Whose arrival at the mansion is being described?',
+    quote:
+      '“...a solemn old man, very helpless and dismayed, bundled up in a long cheap ulster against the warm September day.”',
+    options: ['Henry C. Gatz', 'Dan Cody', 'Meyer Wolfshiem', 'Michaelis'],
+    correctIndex: 0,
+    explanation:
+      'Gatsby’s father, Henry C. Gatz, arrives from Minnesota in Ch. 9 and postpones the funeral until he gets there.',
+    textRef: 'Ch. 9, p. 167'
   },
   {
     id: 'qid-22',
-    chapterId: 'ch-13-ending-irony',
-    type: 'quote_id',
-    prompt: 'Where do these closing lines appear in the novel?',
-    quote: '“So we beat on, boats against the current, borne back ceaselessly into the past.”',
+    chapterId: 'ch-15-colors',
+    type: 'quote_subject',
+    prompt: 'Who are being described?',
+    quote:
+      '“They were both in white, and their dresses were rippling and fluttering as if they had just been blown back in after a short flight around the house.”',
     options: [
-      'At the end of Chapter 1 when Gatsby reaches for the green light',
-      'At the end of Chapter 5 after Daisy tours Gatsby’s mansion',
-      'At the end of Chapter 7 after Myrtle’s death',
-      'The final line of Chapter 9 (and the entire novel)'
+      'Daisy Buchanan and Jordan Baker',
+      'Myrtle Wilson and Catherine',
+      'Daisy Buchanan and Pammy',
+      'Jordan Baker and Lucille McKee'
     ],
-    correctIndex: 3,
-    explanation: 'These are the iconic final words of Chapter 9 (p. 193), spoken by Nick as he sits on the West Egg beach.',
-    textRef: 'Ch. 9, p. 193'
+    correctIndex: 0,
+    explanation:
+      'Nick describes Daisy and Jordan on the couch in Ch. 1. Their white dresses suggest purity, but both women are careless.',
+    textRef: 'Ch. 1, p. 8'
   }
 ];

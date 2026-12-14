@@ -39,7 +39,7 @@ export const trueFalseQuestions: TrueFalseQuestion[] = [
     prompt: 'Determine whether this statement is True or False:',
     statement: 'Daisy’s daughter Pammy is a ten-year-old girl who attends boarding school in New York.',
     correctAnswer: false,
-    explanation: 'False. Pammy is two years old in Ch. 1 (p. 12) and appears briefly at the Buchanans’ lunch in Ch. 7 (p. 124–125).',
+    explanation: 'False. Daisy says Pammy “is three years old” in Ch. 1, and Pammy appears briefly at the Buchanans’ lunch in Ch. 7.',
     textRef: 'Ch. 1, p. 12'
   },
   {
@@ -139,7 +139,7 @@ export const trueFalseQuestions: TrueFalseQuestion[] = [
     prompt: 'Determine whether this statement is True or False:',
     statement: 'The Valley of Ashes is located in East Egg, right behind Tom Buchanan’s stables.',
     correctAnswer: false,
-    explanation: 'False. The Valley of Ashes is in Queens, about halfway between West Egg and New York City (Ch. 2, p. 26).',
+    explanation: 'False. The Valley of Ashes lies between West Egg and New York, beside the road and the railroad, not in East Egg (Ch. 2, p. 26).',
     textRef: 'Ch. 2, p. 26'
   },
   {
@@ -157,9 +157,9 @@ export const trueFalseQuestions: TrueFalseQuestion[] = [
     chapterId: 'ch-5-setting',
     type: 'true_false',
     prompt: 'Determine whether this statement is True or False:',
-    statement: 'Nick Carraway fought in the Great War (World War I) in the Third Division, Ninth Machine-Gun Battalion.',
+    statement: 'Nick Carraway served in the First Division, Twenty-eighth Infantry, and Gatsby says he was in the Sixteenth until June 1918.',
     correctAnswer: true,
-    explanation: 'True. Nick and Gatsby bond over both having been in the Third Division during the war (Ch. 3, p. 52).',
+    explanation: 'True. At Gatsby’s party in Ch. 3, Gatsby asks, “Weren’t you in the First Division during the war?” Nick answers, “Why yes. I was in the Twenty-eighth Infantry.” Gatsby replies, “I was in the Sixteenth until June nineteen-eighteen” (Ch. 3, p. 52).',
     textRef: 'Ch. 3, p. 52'
   },
   {
